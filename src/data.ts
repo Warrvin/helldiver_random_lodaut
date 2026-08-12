@@ -40,7 +40,7 @@ export const WARBONDS: Warbond[] = [
 	{ id: 'exo', nameRu: 'ЭКЗОЭКСПЕРТЫ', nameEn: 'Exo Experts' },
 	{ id: 'halo', nameRu: 'УДАРНЫЕ ВОЙСКА ОБОРОНЫ ДЕМОКРАТИИ', nameEn: 'Obedient Democracy Support Troopers' },
 	{ id: 'killzone', nameRu: 'ПРАВЕДНЫЕ ВОЗРОЖДЕННЫЕ', nameEn: 'Righteous Revenants' },
-	{ id: 'warhammer', nameRu: 'ПОКА НЕ ЯСНО', nameEn: 'Castellan\’s Creed' },
+	{ id: 'warhammer', nameRu: 'ИДЕАЛЫ КАСТЕЛЯНА', nameEn: 'Castellan\’s Creed' },
 ];
 
 export const ITEMS: LoadoutItem[] = [
@@ -192,16 +192,16 @@ export const ITEMS: LoadoutItem[] = [
 
   // --- GEAR/ARMOR ---
   // Heavy
-  // {
-  //  id: 'tg-122-demo-trooper',
-  //  nameRu: 'TG-122 ',
-  //  nameEn: 'TG-122 Demo-Trooper',
-  //  category: 'armor',
-  //  warbond: 'warhammer',
-  //  typeRu: 'Тяжелая броня',
-  //  typeEn: 'Heavy Armor',
-  //  imageUrl: './assets/gear/armor/heavy/TG-122_Demo-Trooper_Armor_Icon.png',
-  // },
+   {
+    id: 'tg-122-demo-trooper',
+    nameRu: 'TG-122 «Солдат демократии»',
+    nameEn: 'TG-122 Demo-Trooper',
+    category: 'armor',
+    warbond: 'warhammer',
+    typeRu: 'Тяжелая броня',
+    typeEn: 'Heavy Armor',
+    imageUrl: './assets/gear/armor/heavy/TG-122_Demo-Trooper_Armor_Icon.png',
+   },
    {
     id: 'fs-05-marksman',
     nameRu: 'FS-05 «Меткий стрелок»',
@@ -754,16 +754,16 @@ export const ITEMS: LoadoutItem[] = [
     imageUrl: './assets/gear/armor/light/123px-O-3_Free_Spirit_Armor_Render.png',
   },
   // Medium
-  //{
-  //  id: 'tg-8-sharpshooter',
-  //  nameRu: 'TG-8 ',
-  //  nameEn: 'TG-8 Sharpshooter',
-  //  category: 'armor',
-  //  warbond: 'warhammer',
-  //  typeRu: 'Средняя броня',
-  //  typeEn: 'Medium Armor',
-  //  imageUrl: './assets/gear/armor/medium/TG-8_Sharpshooter_Armor_Icon.png',
-  //},
+  {
+    id: 'tg-8-sharpshooter',
+    nameRu: 'TG-8 «Меткий стрелок»',
+    nameEn: 'TG-8 Sharpshooter',
+    category: 'armor',
+    warbond: 'warhammer',
+    typeRu: 'Средняя броня',
+    typeEn: 'Medium Armor',
+    imageUrl: './assets/gear/armor/medium/TG-8_Sharpshooter_Armor_Icon.png',
+  },
   {
     id: 'dp-8-mountain-scaled',
     nameRu: 'DP-8 «Покоренный пик»',
@@ -1646,16 +1646,16 @@ export const ITEMS: LoadoutItem[] = [
     imageUrl: './assets/stratagems/supply_permit/backpacks/K-9_Stratagem_Icon_Background.png',
   },
   // Support Weapons
-  //{
-  //  id: '40-k-meltagun',
-  // nameRu: '40-K ',
-  //  nameEn: '40-K Meltagun',
-  //  category: 'support',
-  //  warbond: 'warhammer',
-  //  typeRu: 'Вспомогательное оружие',
-  //  typeEn: 'Support Weapon Stratagem',
-  //  imageUrl: './assets/stratagems/supply_permit/support_weapons/',
-  //},
+  {
+    id: '40-k-meltagun',
+    nameRu: '40/K «Плавкопушка»',
+    nameEn: '40/K Meltagun',
+    category: 'support',
+    warbond: 'warhammer',
+    typeRu: 'Вспомогательное оружие',
+    typeEn: 'Support Weapon Stratagem',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Support_Weapon_Stratagem_Fallback_Icon.png',
+  },
   {
     id: 'airburst-rocket',
     nameRu: 'RL-77 «Ракетница с подрывом в воздухе»',
@@ -2059,6 +2059,16 @@ export const ITEMS: LoadoutItem[] = [
   },
 
   // --- THROWABLES/SPECIAL ---
+  {
+    id: 'g-40-k-meltamine',
+    nameRu: 'G/40-K «Плавкомина»',
+    nameEn: 'G/40-K Meltamine',
+    category: 'throwable',
+    warbond: 'warhammer',
+    typeRu: 'Плавкомина',
+    typeEn: 'Meltamine',
+    imageUrl: './assets/throwables/special/G-40-K_Meltamine_Throwable_Icon.png',
+  },
   {
     id: 'g-109-urchin',
     nameRu: 'G-109 «Озорник»',
@@ -2496,7 +2506,17 @@ export const ITEMS: LoadoutItem[] = [
     typeEn: 'Bolt-Action Rifle',
     imageUrl: './assets/weapons/primary/explosive/R-36_Eruptor_Primary_Render.png',
   },
-  // Marksman Rifles
+  // Marksman Rifles 
+  {
+    id: 'r-40-k-hot-shot-marksman-rifle',
+    nameRu: 'R/40-K Марксманская винтовка «Лихач»',
+    nameEn: 'R/40-K Hot-Shot Marksman Rifle',
+    category: 'primary',
+    warbond: 'warhammer',
+    typeRu: 'Марксманская винтовка',
+    typeEn: 'Marksman Rifle',
+    imageUrl: './assets/weapons/primary/marksman_rifles/R-40-K_Hot-Shot_Marksman_Rifle_Primary_Icon.png',
+  },
   {
     id: 'r-2124-constitution',
     nameRu: 'R-2124 «Конституция»',
@@ -2844,6 +2864,16 @@ export const ITEMS: LoadoutItem[] = [
     imageUrl: './assets/weapons/secondary/melee/CQC-73_Entrenchment_Tool_Secondary_Render.png',
   },
   // Pistols
+  {
+    id: 'p-40-k-bolt-pistol',
+    nameRu: 'P/40-K «Болторез»',
+    nameEn: 'P/40-K Bolt Pistol',
+    category: 'secondary',
+    warbond: 'warhammer',
+    typeRu: 'Пистолет',
+    typeEn: 'Pistol',
+    imageUrl: './assets/weapons/secondary/pistols/P-40-K_Bolt_Pistol_Secondary_Icon.png',
+  },
   {
     id: 'm6c-socom',
     nameRu: 'M6C/SOCOM Пистолет',
