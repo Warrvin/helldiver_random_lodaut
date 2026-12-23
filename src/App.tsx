@@ -56,13 +56,11 @@ export default function App() {
   });
 
   const ALL_KEYS = [
-    "attachments", "chemical", "control", "cutting", "default", "democratic", "dust",
-    "entrenched", "exo", "flame", "justice", "killzone", "law", "limited",
+    ...WARBONDS.map(w => w.id),
+    "attachments", "limited",
     "loadout-armor", "loadout-backpack", "loadout-booster", "loadout-defensive",
     "loadout-offensive", "loadout-primary", "loadout-secondary", "loadout-support",
-    "loadout-throwable", "masters", "odst", "polar", "python", "redacted",
-    "servants", "siege", "singlebackpack", "singlesupport", "steeled",
-    "superstore", "truth", "urban", "viper"
+    "loadout-throwable", "singlebackpack", "singlesupport"
   ];
 
   // Load URL state on mount
