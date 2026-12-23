@@ -13,6 +13,7 @@ export interface LoadoutItem {
   typeRu?: string;
   typeEn?: string;
   imageUrl?: string;
+  code?: string;
 }
 
 export const WARBONDS: Warbond[] = [
@@ -55,7 +56,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Armed Resupply Pods',
     category: 'booster',
     warbond: 'urban-legends',
-    imageUrl: './assets/boosters/Armed_Resupply_Pods_Booster_Icon.png',
+    imageUrl: './assets/boosters/Armed_Resupply_Pods_Booster_Icon.webp',
   },
   {
     id: 'booster-concealed-insertion',
@@ -63,7 +64,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Concealed Insertion',
     category: 'booster',
     warbond: 'redacted-regiment',
-    imageUrl: './assets/boosters/Concealed_Insertion_Booster_Icon.png',
+    imageUrl: './assets/boosters/Concealed_Insertion_Booster_Icon.webp',
   },
   {
     id: 'booster-dead-sprint',
@@ -71,7 +72,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Dead Sprint',
     category: 'booster',
     warbond: 'truth',
-    imageUrl: './assets/boosters/Dead_Sprint_Booster_Icon.png',
+    imageUrl: './assets/boosters/Dead_Sprint_Booster_Icon.webp',
   },
   {
     id: 'booster-experimental-infusion',
@@ -79,7 +80,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Experimental Infusion',
     category: 'booster',
     warbond: 'viper',
-    imageUrl: './assets/boosters/Experimental_Infusion_Booster_Icon.png',
+    imageUrl: './assets/boosters/Experimental_Infusion_Booster_Icon.webp',
   },
   {
     id: 'booster-expert-pilot',
@@ -87,7 +88,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Expert Extraction Pilot',
     category: 'booster',
     warbond: 'democratic',
-    imageUrl: './assets/boosters/Expert_Extraction_Pilot_Booster_Icon.png',
+    imageUrl: './assets/boosters/Expert_Extraction_Pilot_Booster_Icon.webp',
   },
   {
     id: 'booster-firebomb-hellpods',
@@ -95,7 +96,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Firebomb Hellpods',
     category: 'booster',
     warbond: 'flame',
-    imageUrl: './assets/boosters/Firebomb_Hellpods_Booster_Icon.png',
+    imageUrl: './assets/boosters/Firebomb_Hellpods_Booster_Icon.webp',
   },
   {
     id: 'booster-flexible-reinforcement',
@@ -103,7 +104,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Flexible Reinforcement Budget',
     category: 'booster',
     warbond: 'steeled',
-    imageUrl: './assets/boosters/Flexible_Reinforcement_Budget_Booster_Icon.png',
+    imageUrl: './assets/boosters/Flexible_Reinforcement_Budget_Booster_Icon.webp',
   },
   {
     id: 'booster-space-optimization',
@@ -111,7 +112,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Hellpod Space Optimization',
     category: 'booster',
     warbond: 'default',
-    imageUrl: './assets/boosters/Hellpod_Space_Optimization_Booster_Icon.png',
+    imageUrl: './assets/boosters/Hellpod_Space_Optimization_Booster_Icon.webp',
   },
   {
     id: 'booster-increased-reinforcement',
@@ -119,7 +120,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Increased Reinforcement Budget',
     category: 'booster',
     warbond: 'default',
-    imageUrl: './assets/boosters/Increased_Reinforcement_Budget_Booster_Icon.png',
+    imageUrl: './assets/boosters/Increased_Reinforcement_Budget_Booster_Icon.webp',
   },
   {
     id: 'booster-localization-confusion',
@@ -127,7 +128,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Localization Confusion',
     category: 'booster',
     warbond: 'cutting',
-    imageUrl: './assets/boosters/Localization_Confusion_Booster_Icon.png',
+    imageUrl: './assets/boosters/Localization_Confusion_Booster_Icon.webp',
   },
   {
     id: 'booster-motivational-shocks',
@@ -135,7 +136,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Motivational Shocks',
     category: 'booster',
     warbond: 'polar',
-    imageUrl: './assets/boosters/Motivational_Shocks_Booster_Icon.png',
+    imageUrl: './assets/boosters/Motivational_Shocks_Booster_Icon.webp',
   },
   {
     id: 'booster-muscle-enhancement',
@@ -143,7 +144,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Muscle Enhancement',
     category: 'booster',
     warbond: 'default',
-    imageUrl: './assets/boosters/Muscle_Enhancement_Booster_Icon.png',
+    imageUrl: './assets/boosters/Muscle_Enhancement_Booster_Icon.webp',
   },
   {
     id: 'booster-sample-extricator',
@@ -151,7 +152,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Sample Extricator',
     category: 'booster',
     warbond: 'borderline-justice',
-    imageUrl: './assets/boosters/Sample_Extricator_Booster_Icon.png',
+    imageUrl: './assets/boosters/Sample_Extricator_Booster_Icon.webp',
   },
   {
     id: 'booster-sample-scanner',
@@ -159,7 +160,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Sample Scanner',
     category: 'booster',
     warbond: 'masters-of-ceremony',
-    imageUrl: './assets/boosters/Sample_Scanner_Booster_Icon.png',
+    imageUrl: './assets/boosters/Sample_Scanner_Booster_Icon.webp',
   },
   {
     id: 'booster-stamina-enhancement',
@@ -167,7 +168,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Stamina Enhancement',
     category: 'booster',
     warbond: 'default',
-    imageUrl: './assets/boosters/Stamina_Enhancement_Booster_Icon.png',
+    imageUrl: './assets/boosters/Stamina_Enhancement_Booster_Icon.webp',
   },
   {
     id: 'booster-stun-pods',
@@ -175,7 +176,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Stun Pods',
     category: 'booster',
     warbond: 'force-of-law',
-    imageUrl: './assets/boosters/Stun_Pods_Booster_Icon.png',
+    imageUrl: './assets/boosters/Stun_Pods_Booster_Icon.webp',
   },
   {
     id: 'booster-uav-recon',
@@ -183,7 +184,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'UAV Recon Booster',
     category: 'booster',
     warbond: 'default',
-    imageUrl: './assets/boosters/UAV_Recon_Booster_Booster_Icon.png',
+    imageUrl: './assets/boosters/UAV_Recon_Booster_Booster_Icon.webp',
   },
   {
     id: 'booster-vitality-enhancement',
@@ -191,7 +192,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Vitality Enhancement',
     category: 'booster',
     warbond: 'default',
-    imageUrl: './assets/boosters/Vitality_Enhancement_Booster_Icon.png',
+    imageUrl: './assets/boosters/Vitality_Enhancement_Booster_Icon.webp',
   },
   {
     id: 'booster-surplus-eat-allocation',
@@ -199,7 +200,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Surplus EAT Allocation',
     category: 'booster',
     warbond: 'ironclad-democracy',
-    imageUrl: './assets/boosters/Surplus_EAT_Allocation_Booster_Icon.png',
+    imageUrl: './assets/boosters/Surplus_EAT_Allocation_Booster_Icon.svg',
   },
   {
     id: 'booster-integrated-extinguishers',
@@ -207,7 +208,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'Integrated Extinguishers',
     category: 'booster',
     warbond: 'ironclad-democracy',
-    imageUrl: './assets/boosters/Integrated_Extinguishers_Booster_Icon.png',
+    imageUrl: './assets/boosters/Integrated_Extinguishers_Booster_Icon.svg',
   },
   {
     id: 'booster-frv-support-incinerator',
@@ -215,7 +216,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'FRV Support: Incinerator',
     category: 'booster',
     warbond: 'helldrivers',
-    imageUrl: './assets/boosters/FRV_Support_Incinerator_Booster_Icon.png',
+    imageUrl: './assets/boosters/FRV_Support_Incinerator_Booster_Icon.svg',
   },
   {
     id: 'booster-frv-support-gunner',
@@ -223,7 +224,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'FRV Support: Gunner',
     category: 'booster',
     warbond: 'helldrivers',
-    imageUrl: './assets/boosters/FRV_Support_Gunner_Booster_Icon.png',
+    imageUrl: './assets/boosters/FRV_Support_Gunner_Booster_Icon.svg',
   },
   {
     id: 'booster-frv-support-supply',
@@ -231,7 +232,7 @@ export const ITEMS: LoadoutItem[] = [
     nameEn: 'FRV Support: Supply',
     category: 'booster',
     warbond: 'helldrivers',
-    imageUrl: './assets/boosters/FRV_Support_Supply_Booster_Icon.png',
+    imageUrl: './assets/boosters/FRV_Support_Supply_Booster_Icon.svg',
   },
 
   // --- GEAR/ARMOR ---
@@ -244,7 +245,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'warhammer',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/TG-122_Demo-Trooper_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/heavy/TG-122_Demo-Trooper_Armor_Icon.webp',
    },
    {
     id: 'fs-05-marksman',
@@ -254,7 +255,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-FS-05_Marksman_Body_Icon.png',
+    imageUrl: './assets/gear/armor/heavy/123px-FS-05_Marksman_Body_Icon.webp',
   },
   {
     id: 'fs-23-battle',
@@ -264,7 +265,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-FS-23_Battle_Master_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-FS-23_Battle_Master_Armor_Render.webp',
   },
   {
     id: 'sa-32-dynamo',
@@ -274,7 +275,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'steeled',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-SA-32_Dynamo_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-SA-32_Dynamo_Armor_Render.webp',
   },
   {
     id: 'b-27-fortified-commando',
@@ -284,7 +285,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-B-27_Fortified_Commando_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-B-27_Fortified_Commando_Armor_Render.webp',
   },
   {
     id: 'fs-61-dreadnought',
@@ -294,7 +295,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-FS-61_Dreadnought_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-FS-61_Dreadnought_Armor_Render.webp',
   },
   {
     id: 'fs-11-executioner',
@@ -304,7 +305,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-FS-11_Executioner_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-FS-11_Executioner_Armor_Render.webp',
   },
   {
     id: 'cm-17-butcher',
@@ -314,7 +315,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-CM-17_Butcher_Body_Icon.png',
+    imageUrl: './assets/gear/armor/heavy/123px-CM-17_Butcher_Body_Icon.webp',
   },
   {
     id: 'fs-55-devastator',
@@ -324,7 +325,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'democratic',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-FS-55_Devastator_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-FS-55_Devastator_Armor_Render.webp',
   },
   {
     id: 'ce-64-grenadier',
@@ -334,7 +335,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-CE-64_Grenadier_Body_Icon.png',
+    imageUrl: './assets/gear/armor/heavy/123px-CE-64_Grenadier_Body_Icon.webp',
   },
   {
     id: 'cw-36-winter-warrior',
@@ -344,7 +345,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'polar',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-CW-36_Winter_Warrior_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-CW-36_Winter_Warrior_Armor_Render.webp',
   },
   {
     id: 'cw-22-kodiak',
@@ -354,7 +355,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'polar',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-CW-22_Kodiak_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-CW-22_Kodiak_Armor_Render.webp',
   },
   {
     id: 'ce-101-guerilla-gorilla',
@@ -364,7 +365,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-CE-101_Guerilla_Gorilla_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-CE-101_Guerilla_Gorilla_Armor_Render.webp',
   },
   {
     id: 'ph-202-twigsnapper',
@@ -374,7 +375,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'viper',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-PH-202_Twigsnapper_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-PH-202_Twigsnapper_Armor_Render.webp',
   },
   {
     id: 'i-44-salamander',
@@ -384,7 +385,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-I-44_Salamander_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-I-44_Salamander_Armor_Render.webp',
   },
   {
     id: 'af-52-lockdown',
@@ -394,7 +395,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-AF-52_Lockdown_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-AF-52_Lockdown_Armor_Render.webp',
   },
   {
     id: 'sr-64-cinderblock',
@@ -404,7 +405,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-SR-64_Cinderblock_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-SR-64_Cinderblock_Armor_Render.webp',
   },
   {
     id: 'sr-18-roadblock',
@@ -414,7 +415,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'urban-legends',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-SR-18_Roadblock_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-SR-18_Roadblock_Armor_Render.webp',
   },
   {
     id: 'gs-66-lawmaker',
@@ -424,7 +425,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'borderline-justice',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-GS-66_Lawmaker_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-GS-66_Lawmaker_Armor_Render.webp',
   },
   {
     id: 're-824-bearer-of-the-standard',
@@ -434,7 +435,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-RE-824_Bearer_of_the_Standard_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-RE-824_Bearer_of_the_Standard_Armor_Render.webp',
   },
   {
     id: 'bp-77-grand-juror',
@@ -444,7 +445,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-BP-77_Grand_Juror_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-BP-77_Grand_Juror_Armor_Render.webp',
   },
   {
     id: 'ad-49-apollonian',
@@ -454,7 +455,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'control-group',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-AD-49_Apollonian_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-AD-49_Apollonian_Armor_Render.webp',
   },
   {
     id: 'ds-42-federations-blade',
@@ -474,7 +475,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'python-commandos',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-RS-40_Beast_of_Prey_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-RS-40_Beast_of_Prey_Armor_Render.webp',
   },
   {
     id: 'sa-8-ram',
@@ -484,7 +485,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'siege-breakers',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-SA-8_Ram_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-SA-8_Ram_Armor_Render.webp',
   },
   {
     id: 'cpr-80-bulwark',
@@ -494,7 +495,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-CPR-80_Bulwark_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-CPR-80_Bulwark_Armor_Render.webp',
   },
   {
     id: 'o-2-heavy-operator',
@@ -504,7 +505,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'exo',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/123px-O-2_Heavy_Operator_Armor_Render.png',
+    imageUrl: './assets/gear/armor/heavy/123px-O-2_Heavy_Operator_Armor_Render.webp',
   },
   // Light
   {
@@ -515,7 +516,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-SC-37_Legionnaire_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-SC-37_Legionnaire_Armor_Render.webp',
   },
   {
     id: 'sc-34-infiltrator',
@@ -525,7 +526,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-SC-34_Infiltrator_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-SC-34_Infiltrator_Armor_Render.webp',
   },
   {
     id: 'sc-30-trailblazer-scout',
@@ -535,7 +536,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-SC-30_Trailblazer_Scout_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-SC-30_Trailblazer_Scout_Armor_Render.webp',
   },
   {
     id: 'ce-74-breaker',
@@ -545,7 +546,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-CE-74_Breaker_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-CE-74_Breaker_Armor_Render.webp',
   },
   {
     id: 'fs-38-eradicator',
@@ -555,7 +556,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-FS-38_Eradicator_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-FS-38_Eradicator_Armor_Render.webp',
   },
   {
     id: 'b-08-light-gunner',
@@ -565,7 +566,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-B-08_Light_Gunner_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-B-08_Light_Gunner_Armor_Render.webp',
   },
   {
     id: 'cm-21-trench-paramedic',
@@ -575,7 +576,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-CM-21_Trench_Paramedic_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-CM-21_Trench_Paramedic_Armor_Render.webp',
   },
   {
     id: 'ce-67-titan',
@@ -585,7 +586,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-CE-67_Titan_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-CE-67_Titan_Armor_Render.webp',
   },
   {
     id: 'ex-00-prototype-x',
@@ -595,7 +596,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'cutting',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-EX-00_Prototype_X_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-EX-00_Prototype_X_Armor_Render.webp',
   },
   {
     id: 'ce-07-demolition-specialist',
@@ -605,7 +606,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'democratic',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-CE-07_Demolition_Specialist_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-CE-07_Demolition_Specialist_Armor_Render.webp',
   },
   {
     id: 'fs-37-ravager',
@@ -615,7 +616,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-FS-37_Ravager_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-FS-37_Ravager_Armor_Render.webp',
   },
   {
     id: 'cw-4-arctic-ranger',
@@ -625,7 +626,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'polar',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-CW-4_Arctic_Ranger_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-CW-4_Arctic_Ranger_Armor_Render.webp',
   },
   {
     id: 'ph-9-predator',
@@ -635,7 +636,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'viper',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-PH-9_Predator_Body_Icon.png',
+    imageUrl: './assets/gear/armor/light/123px-PH-9_Predator_Body_Icon.webp',
   },
   {
     id: 'i-09-heatseeker',
@@ -645,7 +646,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'flame',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-I-09_Heatseeker_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-I-09_Heatseeker_Armor_Render.webp',
   },
   {
     id: 'af-50-noxious-ranger',
@@ -655,7 +656,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'chemical',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-AF-50_Noxious_Ranger_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-AF-50_Noxious_Ranger_Armor_Render.webp',
   },
   {
     id: 'uf-16-inspector',
@@ -665,7 +666,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'truth',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-UF-16_Inspector_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-UF-16_Inspector_Armor_Render.webp',
   },
   {
     id: 'sr-24-street-scout',
@@ -675,7 +676,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'urban-legends',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-SR-24_Street_Scout_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-SR-24_Street_Scout_Armor_Render.webp',
   },
   {
     id: 'ac-2-obedient',
@@ -685,7 +686,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'killzone',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-AC-2_Obedient_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-AC-2_Obedient_Armor_Render.webp',
   },
   {
     id: 'ie-57-hell-bent',
@@ -695,7 +696,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-IE-57_Hell-Bent_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-IE-57_Hell-Bent_Armor_Render.webp',
   },
   {
     id: 'gs-11-democracys-deputy',
@@ -715,7 +716,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'masters-of-ceremony',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-RE-1861_Parade_Commander_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-RE-1861_Parade_Commander_Armor_Render.webp',
   },
   {
     id: 'bp-32-jackboot',
@@ -725,7 +726,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'force-of-law',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-BP-32_Jackboot_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-BP-32_Jackboot_Armor_Render.webp',
   },
   {
     id: 'ad-11-livewire',
@@ -735,7 +736,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-AD-11_Livewire_Body_Icon.png',
+    imageUrl: './assets/gear/armor/light/123px-AD-11_Livewire_Body_Icon.webp',
   },
   {
     id: 'ds-10-big-game-hunter',
@@ -745,7 +746,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-DS-10_Big_Game_Hunter_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-DS-10_Big_Game_Hunter_Armor_Render.webp',
   },
   {
     id: 'rs-20-constrictor',
@@ -755,7 +756,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'python-commandos',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-RS-20_Constrictor_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-RS-20_Constrictor_Armor_Render.webp',
   },
   {
     id: 'rs-100-sanctioner',
@@ -765,7 +766,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-RS-100_Sanctioner_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-RS-100_Sanctioner_Armor_Render.webp',
   },
   {
     id: 'rs-89-shadow-paragon',
@@ -775,7 +776,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'redacted-regiment',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-RS-89_Shadow_Paragon_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-RS-89_Shadow_Paragon_Armor_Render.webp',
   },
   {
     id: 'cph-26-commandant',
@@ -785,7 +786,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'entrenched-division',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-CPH-26_Commandant_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-CPH-26_Commandant_Armor_Render.webp',
   },
   {
     id: 'o-3-free-spirit',
@@ -795,7 +796,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'exo',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/123px-O-3_Free_Spirit_Armor_Render.png',
+    imageUrl: './assets/gear/armor/light/123px-O-3_Free_Spirit_Armor_Render.webp',
   },
   // Medium
   {
@@ -806,7 +807,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'warhammer',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/TG-8_Sharpshooter_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/medium/TG-8_Sharpshooter_Armor_Icon.webp',
   },
   {
     id: 'dp-8-mountain-scaled',
@@ -816,7 +817,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-DP-8_Mountain-Scaled_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-DP-8_Mountain-Scaled_Armor_Render.webp',
   },
   {
     id: 'rs-6-fiend-destroyer',
@@ -826,7 +827,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-RS-6_Fiend_Destroyer_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-RS-6_Fiend_Destroyer_Armor_Render.webp',
   },
   {
     id: 'o-44-bonded-pilot',
@@ -836,7 +837,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-O-44_Bonded_Pilot_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-O-44_Bonded_Pilot_Armor_Render.webp',
   },
   {
     id: 'b-01-tactical',
@@ -846,7 +847,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-B-01_Tactical_v1_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-B-01_Tactical_v1_Armor_Render.webp',
   },
   {
     id: 'ce-27-ground',
@@ -856,7 +857,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'democratic',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-CE-27_Ground_Breaker_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-CE-27_Ground_Breaker_Armor_Render.webp',
   },
   {
     id: 'ce-35-trench',
@@ -866,7 +867,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-CE-35_Trench_Engineer_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-CE-35_Trench_Engineer_Armor_Render.webp',
   },
   {
     id: 'ce-81-juggernaut',
@@ -876,7 +877,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-CE-81_Juggernaut_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-CE-81_Juggernaut_Armor_Render.webp',
   },
   {
     id: 'cw-9-white',
@@ -886,7 +887,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-CW-9_White_Wolf_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-CW-9_White_Wolf_Armor_Render.webp',
   },
   {
     id: 'ex-03-prototype',
@@ -896,7 +897,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'cutting',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-EX-03_Prototype_3_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-EX-03_Prototype_3_Armor_Render.webp',
   },
   {
     id: 'sa-25-steel',
@@ -906,7 +907,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'steeled',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-SA-25_Steel_Trooper_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-SA-25_Steel_Trooper_Armor_Render.webp',
   },
   {
     id: 'sa-12-servo',
@@ -916,7 +917,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'steeled',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-SA-12_Servo_Assisted_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-SA-12_Servo_Assisted_Armor_Render.webp',
   },
   {
     id: 'sc-15-drone',
@@ -926,7 +927,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-SC-15_Drone_Master_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-SC-15_Drone_Master_Armor_Render.webp',
   },
   {
     id: 'cm-09-bonesnapper',
@@ -936,7 +937,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-CM-09_Bonesnapper_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-CM-09_Bonesnapper_Armor_Render.webp',
   },
   {
     id: 'cm-10-clinician',
@@ -946,7 +947,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-CM-10_Clinician_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-CM-10_Clinician_Armor_Render.webp',
   },
   {
     id: 'cm-14-physician',
@@ -956,7 +957,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-CM-14_Physician_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-CM-14_Physician_Armor_Render.webp',
   },
   {
     id: 'dp-40-hero',
@@ -966,7 +967,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-DP-40_Hero_of_the_Federation_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-DP-40_Hero_of_the_Federation_Armor_Render.webp',
   },
   {
     id: 'dp-11-champion',
@@ -976,7 +977,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-DP-11_Champion_of_the_People_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-DP-11_Champion_of_the_People_Armor_Render.webp',
   },
   {
     id: 'fs-34-exterminator',
@@ -986,7 +987,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-FS-34_Exterminator_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-FS-34_Exterminator_Armor_Render.webp',
   },
   {
     id: 'b-24-enforcer',
@@ -1006,7 +1007,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-SA-04_Combat_Technician_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-SA-04_Combat_Technician_Armor_Render.webp',
   },
   {
     id: 'a-9-helljumper',
@@ -1016,7 +1017,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'halo',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-A-9_Helljumper_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-A-9_Helljumper_Armor_Render.webp',
   },
   {
     id: 'a-35-recon',
@@ -1036,7 +1037,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'freedom-servants',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-IE-3_Martyr_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-IE-3_Martyr_Armor_Render.webp',
   },
   {
     id: 'ie-12-righteous',
@@ -1046,7 +1047,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'freedom-servants',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-IE-12_Righteous_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-IE-12_Righteous_Armor_Render.webp',
   },
   {
     id: 'gs-17-frontier',
@@ -1056,7 +1057,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'borderline-justice',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-GS-17_Frontier_Marshal_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-GS-17_Frontier_Marshal_Armor_Render.webp',
   },
   {
     id: 're-2310-honorary',
@@ -1066,7 +1067,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'masters-of-ceremony',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-RE-2310_Honorary_Guard_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-RE-2310_Honorary_Guard_Armor_Render.webp',
   },
   {
     id: 'ad-26-bleeding',
@@ -1076,7 +1077,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'control-group',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-AD-26_Bleeding_Edge_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-AD-26_Bleeding_Edge_Armor_Render.webp',
   },
   {
     id: 'uf-84-doubt',
@@ -1086,7 +1087,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-UF-84_Doubt_Killer_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-UF-84_Doubt_Killer_Armor_Render.webp',
   },
   {
     id: 'uf-50-bloodhound',
@@ -1096,7 +1097,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'truth',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-UF-50_Bloodhound_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-UF-50_Bloodhound_Armor_Render.webp',
   },
   {
     id: 'ph-56-jaguar',
@@ -1106,7 +1107,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-PH-56_Jaguar_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-PH-56_Jaguar_Armor_Render.webp',
   },
   {
     id: 'bp-20-corrections',
@@ -1126,7 +1127,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'cutting',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-EX-16_Prototype_16_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-EX-16_Prototype_16_Armor_Render.webp',
   },
   {
     id: 'af-91-field',
@@ -1136,7 +1137,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-AF-91_Field_Chemist_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-AF-91_Field_Chemist_Armor_Render.webp',
   },
   {
     id: 'af-02-hazmaster',
@@ -1146,7 +1147,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'chemical',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-AF-02_Haz-Master_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-AF-02_Haz-Master_Armor_Render.webp',
   },
   {
     id: 'i-92-firefighter',
@@ -1156,7 +1157,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-I-92_Fire_Fighter_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-I-92_Fire_Fighter_Armor_Render.webp',
   },
   {
     id: 'i-102-draconaught',
@@ -1166,7 +1167,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'flame',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-I-102_Draconaught_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-I-102_Draconaught_Armor_Render.webp',
   },
   {
     id: 'ac-1-dutiful',
@@ -1176,7 +1177,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'killzone',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/123px-AC-1_Dutiful_Armor_Render.png',
+    imageUrl: './assets/gear/armor/medium/123px-AC-1_Dutiful_Armor_Render.webp',
   },
   {
     id: 'bfm-16-tanker',
@@ -1186,7 +1187,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'ironclad-democracy',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/BFM-16_Tanker_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/light/BFM-16_Tanker_Body_Armor_Icon.webp',
   },
   {
     id: 'ss-33-mimetic-marshal',
@@ -1196,7 +1197,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'scope-of-authority',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/SS-33_Mimetic_Marshal_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/light/SS-33_Mimetic_Marshal_Body_Armor_Icon.webp',
   },
   {
     id: 'ss-500-pale-prosecutor',
@@ -1206,7 +1207,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/SS-500_Pale_Prosecutor_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/light/SS-500_Pale_Prosecutor_Body_Armor_Icon.webp',
   },
   {
     id: 'kdm-763-pacesetter',
@@ -1216,7 +1217,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'helldrivers',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/KDM-763_Pacesetter_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/light/KDM-763_Pacesetter_Body_Armor_Icon.webp',
   },
   {
     id: 'ps-26-death-commando',
@@ -1226,7 +1227,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'desert-legionnaires',
     typeRu: 'Лёгкая броня',
     typeEn: 'Light Armor',
-    imageUrl: './assets/gear/armor/light/PS-26_Death_Commando_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/light/PS-26_Death_Commando_Body_Armor_Icon.webp',
   },
   {
     id: 'ds-191-scorpion',
@@ -1236,7 +1237,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'dust-devils',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/DS-191_Scorpion_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/medium/DS-191_Scorpion_Body_Armor_Icon.webp',
   },
   {
     id: 'rs-67-null-cipher',
@@ -1246,7 +1247,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'redacted-regiment',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/RS-67_Null_Cipher_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/medium/RS-67_Null_Cipher_Body_Armor_Icon.webp',
   },
   {
     id: 'sa-7-headfirst',
@@ -1256,7 +1257,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'siege-breakers',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/SA-7_Headfirst_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/medium/SA-7_Headfirst_Body_Armor_Icon.webp',
   },
   {
     id: 'cpg-48-sapper',
@@ -1266,7 +1267,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'entrenched-division',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/CPG-48_Sapper_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/medium/CPG-48_Sapper_Body_Armor_Icon.webp',
   },
   {
     id: 'bfm-77-reformer',
@@ -1276,7 +1277,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/BFM-77_Reformer_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/medium/BFM-77_Reformer_Body_Armor_Icon.webp',
   },
   {
     id: 'ss-15-focal-point',
@@ -1286,7 +1287,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'scope-of-authority',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/SS-15_Focal_Point_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/medium/SS-15_Focal_Point_Body_Armor_Icon.webp',
   },
   {
     id: 'kdm-73-dragoon',
@@ -1296,7 +1297,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'helldrivers',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/KDM-73_Dragoon_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/medium/KDM-73_Dragoon_Body_Armor_Icon.webp',
   },
   {
     id: 'ps-01-interplanetary-soldier',
@@ -1306,7 +1307,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'desert-legionnaires',
     typeRu: 'Средняя броня',
     typeEn: 'Medium Armor',
-    imageUrl: './assets/gear/armor/medium/PS-01_Interplanetary_Soldier_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/medium/PS-01_Interplanetary_Soldier_Body_Armor_Icon.webp',
   },
   {
     id: 'kdm-500-outrider',
@@ -1316,7 +1317,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/KDM-500_Outrider_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/heavy/KDM-500_Outrider_Body_Armor_Icon.webp',
   },
   {
     id: 'bfm-220-ironclad',
@@ -1326,7 +1327,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'ironclad-democracy',
     typeRu: 'Тяжелая броня',
     typeEn: 'Heavy Armor',
-    imageUrl: './assets/gear/armor/heavy/BFM-220_Ironclad_Body_Armor_Icon.png',
+    imageUrl: './assets/gear/armor/heavy/BFM-220_Ironclad_Body_Armor_Icon.webp',
   },
 
   // --- STRATAGEMS/DEFENSIVE_PERMIT ---
@@ -1339,7 +1340,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Engineering Bay Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/emplacements/Anti-Personnel_Minefield_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/emplacements/Anti-Personnel_Minefield_Stratagem_Icon_Background.webp',
+    code: '↓←↑→',
   },
   {
     id: 'anti-tank-emplacement',
@@ -1349,7 +1351,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'urban-legends',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Bridge Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/emplacements/Anti-Tank_Emplacement_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/emplacements/Anti-Tank_Emplacement_Stratagem_Icon_Background.webp',
+    code: '↓↑←→→→',
   },
   {
     id: 'anti-tank-mines',
@@ -1359,7 +1362,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Engineering Bay Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/emplacements/Anti-Tank_Mines_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/emplacements/Anti-Tank_Mines_Stratagem_Icon_Background.webp',
+    code: '↓←↑↑',
   },
   {
     id: 'gas-mines',
@@ -1369,7 +1373,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Engineering Bay Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/emplacements/Gas_Mines_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/emplacements/Gas_Mines_Stratagem_Icon_Background.webp',
+    code: '↓←←→',
   },
   {
     id: 'grenadier-battlement',
@@ -1379,7 +1384,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Bridge Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/emplacements/Grenadier_Battlement_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/emplacements/Grenadier_Battlement_Stratagem_Icon_Background.webp',
+    code: '↓→↓←→',
   },
   {
     id: 'hmg-emplacement',
@@ -1389,7 +1395,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Bridge Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/emplacements/HMG_Emplacement_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/emplacements/HMG_Emplacement_Stratagem_Icon_Background.webp',
+    code: '↓↑←→→←',
   },
   {
     id: 'incendiary-mines',
@@ -1399,7 +1406,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Engineering Bay Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/emplacements/Incendiary_Mines_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/emplacements/Incendiary_Mines_Stratagem_Icon_Background.webp',
+    code: '↓←←↓',
   },
   {
     id: 'shield-relay',
@@ -1409,7 +1417,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Engineering Bay Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/emplacements/Shield_Generator_Relay_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/emplacements/Shield_Generator_Relay_Stratagem_Icon_Background.webp',
+    code: '↓↓←→←→',
   },
   // Sentries
   {
@@ -1420,7 +1429,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Robotics Workshop Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/sentries/Autocannon_Sentry_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/sentries/Autocannon_Sentry_Stratagem_Icon_Background.webp',
+    code: '↓↑→↑←↑',
   },
   {
     id: 'mortar-sentry',
@@ -1430,7 +1440,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Robotics Workshop Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/sentries/EMS_Mortar_Sentry_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/sentries/EMS_Mortar_Sentry_Stratagem_Icon_Background.webp',
+    code: '↓↑→→↓',
   },
   {
     id: 'ems-mortar-sentry',
@@ -1440,7 +1451,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Robotics Workshop Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/sentries/EMS_Mortar_Sentry_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/sentries/EMS_Mortar_Sentry_Stratagem_Icon_Background.webp',
+    code: '↓↑→↓→',
   },
   {
     id: 'flame-sentry',
@@ -1450,7 +1462,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'urban-legends',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Robotics Workshop Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/sentries/Flame_Sentry_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/sentries/Flame_Sentry_Stratagem_Icon_Background.webp',
+    code: '↓↑→↓↑↑',
   },
   {
     id: 'gas-mortar-sentry',
@@ -1460,7 +1473,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'entrenched-division',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Robotics Workshop Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/sentries/Gas_Mortar_Sentry_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/sentries/Gas_Mortar_Sentry_Stratagem_Icon_Background.webp',
+    code: '↓↑→↓←',
   },
   {
     id: 'gatling-sentry',
@@ -1470,7 +1484,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Robotics Workshop Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/sentries/Gatling_Sentry_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/sentries/Gatling_Sentry_Stratagem_Icon_Background.webp',
+    code: '↓↑→←',
   },
   {
     id: 'laser-sentry',
@@ -1480,7 +1495,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'control-group',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Robotics Workshop Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/sentries/Laser_Sentry_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/sentries/Laser_Sentry_Stratagem_Icon_Background.webp',
+    code: '↓↑→↓↑→',
   },
   {
     id: 'machine-gun-sentry',
@@ -1490,7 +1506,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Robotics Workshop Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/sentries/Machine_Gun_Sentry_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/sentries/Machine_Gun_Sentry_Stratagem_Icon_Background.webp',
+    code: '↓↑→→↑',
   },
   {
     id: 'rocket-sentry',
@@ -1500,7 +1517,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Robotics Workshop Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/sentries/Rocket_Sentry_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/sentries/Rocket_Sentry_Stratagem_Icon_Background.webp',
+    code: '↓↑→→←',
   },
   {
     id: 'tesla-tower',
@@ -1510,7 +1528,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Оборонительная стратагема',
     typeEn: 'Engineering Bay Stratagem',
-    imageUrl: './assets/stratagems/defensive_permit/sentries/Tesla_Tower_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/defensive_permit/sentries/Tesla_Tower_Stratagem_Icon_Background.webp',
+    code: '↓↑→↑←→',
   },
 
   // --- STRATAGEMS/OFFENSIVE_PERMIT ---
@@ -1523,7 +1542,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Авиаудар «Орла»',
     typeEn: 'Hangar Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_110mm_Rocket_Pods_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_110mm_Rocket_Pods_Stratagem_Icon_Background.webp',
+    code: '↑→↑←',
   },
   {
     id: 'eagle-500kg',
@@ -1533,7 +1553,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Авиаудар «Орла»',
     typeEn: 'Hangar Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_500kg_Bomb_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_500kg_Bomb_Stratagem_Icon_Background.webp',
+    code: '↑→↓↓↓',
   },
   {
     id: 'eagle-airstrike',
@@ -1543,7 +1564,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Авиаудар «Орла»',
     typeEn: 'Hangar Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Airstrike_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Airstrike_Stratagem_Icon_Background.webp',
+    code: '↑→↓→',
   },
   {
     id: 'eagle-cluster',
@@ -1553,7 +1575,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Авиаудар «Орла»',
     typeEn: 'Hangar Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Cluster_Bomb_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Cluster_Bomb_Stratagem_Icon_Background.webp',
+    code: '↑→↓↓→',
   },
   {
     id: 'eagle-napalm',
@@ -1563,7 +1586,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Авиаудар «Орла»',
     typeEn: 'Hangar Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Napalm_Airstrike_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Napalm_Airstrike_Stratagem_Icon_Background.webp',
+    code: '↑→↓↑',
   },
   {
     id: 'eagle-smoke',
@@ -1573,7 +1597,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Авиаудар «Орла»',
     typeEn: 'Hangar Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Smoke_Strike_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Smoke_Strike_Stratagem_Icon_Background.webp',
+    code: '↑→↑↓',
   },
   {
     id: 'eagle-strafing',
@@ -1583,7 +1608,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Авиаудар «Орла»',
     typeEn: 'Hangar Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Strafing_Run_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Strafing_Run_Stratagem_Icon_Background.webp',
+    code: '↑→→',
   },
   // Orbital Strikes
   {
@@ -1594,7 +1620,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_120mm_HE_Barrage_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_120mm_HE_Barrage_Stratagem_Icon_Background.webp',
+    code: '→→↓←→↓',
   },
   {
     id: 'orbital-380-he',
@@ -1604,7 +1631,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_380mm_HE_Barrage_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_380mm_HE_Barrage_Stratagem_Icon_Background.webp',
+    code: '→↓↑↑←↓↓',
   },
   {
     id: 'orbital-airburst',
@@ -1614,7 +1642,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Airburst_Strike_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Airburst_Strike_Stratagem_Icon_Background.webp',
+    code: '→→→',
   },
   {
     id: 'orbital-ems',
@@ -1624,7 +1653,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_EMS_Strike_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_EMS_Strike_Stratagem_Icon_Background.webp',
+    code: '→→←↓',
   },
   {
     id: 'orbital-gas',
@@ -1634,7 +1664,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Gas_Strike_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Gas_Strike_Stratagem_Icon_Background.webp',
+    code: '→→↓→',
   },
   {
     id: 'orbital-gatling',
@@ -1644,7 +1675,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Gatling_Barrage_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Gatling_Barrage_Stratagem_Icon_Background.webp',
+    code: '→↓←↑↑',
   },
   {
     id: 'orbital-laser',
@@ -1654,7 +1686,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Laser_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Laser_Stratagem_Icon_Background.webp',
+    code: '→↓↑→↓',
   },
   {
     id: 'orbital-napalm',
@@ -1664,7 +1697,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'flame',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Napalm_Barrage_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Napalm_Barrage_Stratagem_Icon_Background.webp',
+    code: '→→↓←→↑',
   },
   {
     id: 'orbital-precision',
@@ -1674,7 +1708,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Precision_Strike_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Precision_Strike_Stratagem_Icon_Background.webp',
+    code: '→→↑',
   },
   {
     id: 'orbital-railcannon',
@@ -1684,7 +1719,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Railcannon_Strike_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Railcannon_Strike_Stratagem_Icon_Background.webp',
+    code: '→↑↓↓→',
   },
   {
     id: 'orbital-smoke',
@@ -1694,7 +1730,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Smoke_Strike_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Smoke_Strike_Stratagem_Icon_Background.webp',
+    code: '→→↓↑',
   },
   {
     id: 'orbital-walking',
@@ -1704,7 +1741,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Орбитальный удар',
     typeEn: 'Orbital Cannon Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Walking_Barrage_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/offensive_permit/orbital_strikes/Orbital_Walking_Barrage_Stratagem_Icon_Background.webp',
+    code: '→↓→↓→↓',
   },
   {
     id: 'eagle-gas-airstrike',
@@ -1714,7 +1752,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Авиаудар «Орла»',
     typeEn: 'Hangar Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Gas_Airstrike_Stratagem_Icon.png',
+    imageUrl: './assets/stratagems/offensive_permit/eagle_strikes/Eagle_Gas_Airstrike_Stratagem_Icon.svg',
+    code: '↑→←→',
   },
   {
     id: 'buzzard-mini-nuke-strike',
@@ -1724,7 +1763,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Авиаудар «Канюка»',
     typeEn: 'Hangar Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/buzzard/Buzzard_Mini-Nuke_Strike_Stratagem_Icon.png',
+    imageUrl: './assets/stratagems/offensive_permit/buzzard/Buzzard_Mini-Nuke_Strike_Stratagem_Icon.svg',
+    code: '↑←↓↓↑↑',
   },
   {
     id: 'buzzard-napalm-barrage',
@@ -1734,7 +1774,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Авиаудар «Канюка»',
     typeEn: 'Hangar Stratagem',
-    imageUrl: './assets/stratagems/offensive_permit/buzzard/Buzzard_Napalm_Barrage_Stratagem_Icon.png',
+    imageUrl: './assets/stratagems/offensive_permit/buzzard/Buzzard_Napalm_Barrage_Stratagem_Icon.svg',
+    code: '↑←←→↓↓',
   },
 
   // --- STRATAGEMS/SUPPLY_PERMIT ---
@@ -1747,7 +1788,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Ballistic_Shield_Backpack_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Ballistic_Shield_Backpack_Stratagem_Icon_Background.webp',
+    code: '↓←↓↓↑←',
   },
   {
     id: 'directional-shield',
@@ -1757,7 +1799,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'urban-legends',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Directional_Shield_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Directional_Shield_Stratagem_Icon_Background.webp',
+    code: '↓↑←→↑↑',
   },
   {
     id: 'dog-breath',
@@ -1767,7 +1810,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'chemical',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Dog_Breath_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Dog_Breath_Stratagem_Icon_Background.webp',
+    code: '↓↑←↑→↑',
   },
   {
     id: 'guard-dog-bullet',
@@ -1777,7 +1821,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Guard_Dog_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Guard_Dog_Stratagem_Icon_Background.webp',
+    code: '↓↑←↑→↓',
   },
   {
     id: 'hot-dog',
@@ -1787,7 +1832,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'python-commandos',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Hot_Dog_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Hot_Dog_Stratagem_Icon_Background.webp',
+    code: '↓↑←↑←←',
   },
   {
     id: 'hover-pack',
@@ -1797,7 +1843,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'borderline-justice',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Hover_Pack_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Hover_Pack_Stratagem_Icon_Background.webp',
+    code: '↓↑↑↓←→',
   },
   {
     id: 'jump-pack',
@@ -1807,7 +1854,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Jump_Pack_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Jump_Pack_Stratagem_Icon_Background.webp',
+    code: '↓↑↑↓↑',
   },
   {
     id: 'portable-hellbomb',
@@ -1817,7 +1865,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'freedom-servants',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Portable_Hellbomb_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Portable_Hellbomb_Stratagem_Icon_Background.webp',
+    code: '↓→↑↑↑',
   },
   {
     id: 'guard-dog-laser',
@@ -1827,7 +1876,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Rover_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Rover_Stratagem_Icon_Background.webp',
+    code: '↓↑←↑→→',
   },
   {
     id: 'shield-generator-pack',
@@ -1837,7 +1887,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Shield_Generator_Pack_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Shield_Generator_Pack_Stratagem_Icon_Background.webp',
+    code: '↓↑←→←→',
   },
   {
     id: 'supply-pack',
@@ -1847,7 +1898,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Supply_Pack_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Supply_Pack_Stratagem_Icon_Background.webp',
+    code: '↓←↓↑↑↓',
   },
   {
     id: 'warp-pack',
@@ -1857,7 +1909,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'control-group',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/Warp_Pack_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/Warp_Pack_Stratagem_Icon_Background.webp',
+    code: '↓←→↓←→',
   },
   {
     id: 'k-9-backpack',
@@ -1867,7 +1920,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'force-of-law',
     typeRu: 'Рюкзак',
     typeEn: 'Backpack Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/backpacks/K-9_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/backpacks/K-9_Stratagem_Icon_Background.webp',
+    code: '↓↑←↑→←',
   },
   // Support Weapons
   {
@@ -1878,7 +1932,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'warhammer',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Support_Weapon_Stratagem_Fallback_Icon.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/40-K_Meltagun_Stratagem_Icon.svg',
+    code: '↓←↑←←↓',
   },
   {
     id: 'airburst-rocket',
@@ -1888,7 +1943,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Airburst_Rocket_Launcher_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Airburst_Rocket_Launcher_Stratagem_Icon_Background.webp',
+    code: '↓↑↑←→',
   },
   {
     id: 'anti-materiel-rifle',
@@ -1898,7 +1954,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Anti-Materiel_Rifle_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Anti-Materiel_Rifle_Stratagem_Icon_Background.webp',
+    code: '↓←→↑↓',
   },
   {
     id: 'arc-thrower',
@@ -1908,7 +1965,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Arc_Thrower_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Arc_Thrower_Stratagem_Icon_Background.webp',
+    code: '↓→↓↑←←',
   },
   {
     id: 'autocannon',
@@ -1918,7 +1976,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Autocannon_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Autocannon_Stratagem_Icon_Background.webp',
+    code: '↓←↓↑↑→',
   },
   {
     id: 'grenade-launcher',
@@ -1928,7 +1987,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Belt-Fed_Grenade_Launcher_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Belt-Fed_Grenade_Launcher_Stratagem_Icon_Background.webp',
+    code: '↓←↑←↓',
   },
   {
     id: 'gl-28-belt-fed',
@@ -1938,7 +1998,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'siege-breakers',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Belt-Fed_Grenade_Launcher_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Belt-Fed_Grenade_Launcher_Stratagem_Icon_Background.webp',
+    code: '↓←↑←↑↑',
   },
   {
     id: 'breaching-hammer',
@@ -1948,7 +2009,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'siege-breakers',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Breaching_Hammer_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Breaching_Hammer_Stratagem_Icon_Background.webp',
+    code: '↓←→←↑',
   },
   {
     id: 'bullet-storm',
@@ -1958,7 +2020,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'exo',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Bullet_Storm_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Bullet_Storm_Stratagem_Icon_Background.webp',
+    code: '↓←↓→↑←',
   },
   {
     id: 'c4-pack',
@@ -1968,7 +2031,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'redacted-regiment',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/C4_Pack_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/C4_Pack_Stratagem_Icon_Background.webp',
+    code: '↓→↑↑→↑',
   },
   {
     id: 'commando',
@@ -1978,7 +2042,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Commando_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Commando_Stratagem_Icon_Background.webp',
+    code: '↓←↑↓→',
   },
   {
     id: 'cremator',
@@ -1988,7 +2053,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'entrenched-division',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Cremator_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Cremator_Stratagem_Icon_Background.webp',
+    code: '↓↓→↓↑↑',
   },
   {
     id: 'gl-52-deescalator',
@@ -1998,7 +2064,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'force-of-law',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/De-Escalator_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/De-Escalator_Stratagem_Icon_Background.webp',
+    code: '↓→↑←→',
   },
   {
     id: 'defoliation-tool',
@@ -2008,7 +2075,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'python-commandos',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Defoliation_Tool_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Defoliation_Tool_Stratagem_Icon_Background.webp',
+    code: '↓←→→↓',
   },
   {
     id: 'plas-45-epoch',
@@ -2018,7 +2086,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'control-group',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Epoch_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Epoch_Stratagem_Icon_Background.webp',
+    code: '↓←↑←→',
   },
   {
     id: 'expendable-anti-tank',
@@ -2028,7 +2097,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Expendable_Anti-Tank_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Expendable_Anti-Tank_Stratagem_Icon_Background.webp',
+    code: '↓↓←↑→',
   },
   {
     id: 'flamethrower',
@@ -2038,7 +2108,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Flamethrower_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Flamethrower_Stratagem_Icon_Background.webp',
+    code: '↓←↑↓↑',
   },
   {
     id: 'machine-gun',
@@ -2048,7 +2119,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Heavy_Machine_Gun_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Heavy_Machine_Gun_Stratagem_Icon_Background.webp',
+    code: '↓←↓↑→',
   },
   {
     id: 'heavy-machine-gun',
@@ -2058,7 +2130,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Heavy_Machine_Gun_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Heavy_Machine_Gun_Stratagem_Icon_Background.webp',
+    code: '↓←↑↓↓',
   },
   {
     id: 'laser-cannon',
@@ -2068,7 +2141,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Laser_Cannon_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Laser_Cannon_Stratagem_Icon_Background.webp',
+    code: '↓←↓↑←',
   },
   {
     id: 'eat-411-leveller',
@@ -2078,7 +2152,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'siege-breakers',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Leveller_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Leveller_Stratagem_Icon_Background.webp',
+    code: '↓↓←↑↓',
   },
   {
     id: 'maxigun',
@@ -2088,7 +2163,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'python-commandos',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Maxigun_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Maxigun_Stratagem_Icon_Background.webp',
+    code: '↓←→↓↑↑',
   },
   {
     id: 'one-true-flag',
@@ -2098,7 +2174,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'masters-of-ceremony',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/One_True_Flag_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/One_True_Flag_Stratagem_Icon_Background.webp',
+    code: '↓←→→↑',
   },
   {
     id: 'quasar-cannon',
@@ -2108,7 +2185,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Quasar_Cannon_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Quasar_Cannon_Stratagem_Icon_Background.webp',
+    code: '↓↓↑←→',
   },
   {
     id: 'railgun',
@@ -2118,7 +2196,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Railgun_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Railgun_Stratagem_Icon_Background.webp',
+    code: '↓→↓↑←→',
   },
   {
     id: 'recoilless-rifle',
@@ -2128,7 +2207,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Recoilless_Rifle_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Recoilless_Rifle_Stratagem_Icon_Background.webp',
+    code: '↓←→→←',
   },
   {
     id: 'solo-silo',
@@ -2138,7 +2218,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'dust-devils',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Solo_Silo_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Solo_Silo_Stratagem_Icon_Background.webp',
+    code: '↓↑→↓↓',
   },
   {
     id: 'spear',
@@ -2148,7 +2229,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Spear_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Spear_Stratagem_Icon_Background.webp',
+    code: '↓↓↑↓↓',
   },
   {
     id: 'speargun',
@@ -2158,7 +2240,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'dust-devils',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Speargun_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Speargun_Stratagem_Icon_Background.webp',
+    code: '↓→↓←↑→',
   },
   {
     id: 'stalwart',
@@ -2168,7 +2251,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Stalwart_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Stalwart_Stratagem_Icon_Background.webp',
+    code: '↓←↓↑↑←',
   },
   {
     id: 'wasp-launcher',
@@ -2178,7 +2262,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/W.A.S.P._Launcher_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/W.A.S.P._Launcher_Stratagem_Icon_Background.webp',
+    code: '↓↓↑↓→',
   },
   {
     id: 'sterilizer',
@@ -2188,7 +2273,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'chemical',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Sterilizer_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Sterilizer_Stratagem_Icon_Background.webp',
+    code: '↓←↑↓←',
   },
   {
     id: 'expendable-napalm',
@@ -2198,7 +2284,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'dust-devils',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/Expendable_Napalm_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/Expendable_Napalm_Stratagem_Icon_Background.webp',
+    code: '↓↓←↑←',
   },
   // Vehicles
   {
@@ -2209,7 +2296,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Транспорт',
     typeEn: 'Vehicle Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/vehicles/Supply_FRV_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/vehicles/Supply_FRV_Stratagem_Icon_Background.webp',
+    code: '←↓←←↓↑→',
   },
   {
     id: 'incinerator-frv',
@@ -2219,7 +2307,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Транспорт',
     typeEn: 'Vehicle Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/vehicles/Incinerator_FRV_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/vehicles/Incinerator_FRV_Stratagem_Icon_Background.webp',
+    code: '←↓→←↓↑↑',
   },
   {
     id: 'emancipator-exosuit',
@@ -2229,7 +2318,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Экзокостюм',
     typeEn: 'Exosuit Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/vehicles/Emancipator_Exosuit_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/vehicles/Emancipator_Exosuit_Stratagem_Icon_Background.webp',
+    code: '←↓→↑←↓↑',
   },
   {
     id: 'patriot-exosuit',
@@ -2239,7 +2329,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Экзокостюм',
     typeEn: 'Exosuit Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/vehicles/Patriot_Exosuit_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/vehicles/Patriot_Exosuit_Stratagem_Icon_Background.webp',
+    code: '←↓→↑←↓↓',
   },
   {
     id: 'recon-vehicle',
@@ -2249,7 +2340,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Транспорт',
     typeEn: 'Vehicle Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/vehicles/Fast_Recon_Vehicle_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/vehicles/Fast_Recon_Vehicle_Stratagem_Icon_Background.webp',
   },
   {
     id: 'bastion-tank',
@@ -2259,7 +2350,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Транспорт',
     typeEn: 'Vehicle Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/vehicles/Bastion_MK_XVI_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/vehicles/Bastion_MK_XVI_Stratagem_Icon_Background.webp',
+    code: '←↓→↓←↓↑↓↑',
   },
   {
     id: 'breakthrough-exosuit',
@@ -2269,7 +2361,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'exo',
     typeRu: 'Экзокостюм',
     typeEn: 'Exosuit Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/vehicles/Breakthrough_Exosuit_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/vehicles/Breakthrough_Exosuit_Stratagem_Icon_Background.webp',
+    code: '←↓→←→↓↑',
   },
   {
     id: 'lumberer-exosuit',
@@ -2279,7 +2372,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'exo',
     typeRu: 'Экзокостюм',
     typeEn: 'Exosuit Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/vehicles/Lumberer_Exosuit_Stratagem_Icon_Background.png',
+    imageUrl: './assets/stratagems/supply_permit/vehicles/Lumberer_Exosuit_Stratagem_Icon_Background.webp',
+    code: '←↓→↑→←↑',
   },
   {
     id: 'amw-20-apex',
@@ -2289,7 +2383,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'scope-of-authority',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/AMW-20_Apex_Stratagem_Icon.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/AMW-20_Apex_Stratagem_Icon.svg',
+    code: '↓←←↑↓←',
   },
   {
     id: 'di-2-shield-piercer',
@@ -2299,7 +2394,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'desert-legionnaires',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/DI-2_Shield_Piercer_Stratagem_Icon.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/DI-2_Shield_Piercer_Stratagem_Icon.svg',
+    code: '↓↑←→↓↑',
   },
   {
     id: 'las-44-nova',
@@ -2309,7 +2405,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'scope-of-authority',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/LAS-44_Nova_Stratagem_Icon.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/LAS-44_Nova_Stratagem_Icon.svg',
+    code: '↓←→↓↓',
   },
   {
     id: 'bom-30-stone-burner',
@@ -2319,7 +2416,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'desert-legionnaires',
     typeRu: 'Вспомогательное оружие',
     typeEn: 'Support Weapon Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/support_weapons/BOM-30_Stone_Burner_Stratagem_Icon.png',
+    imageUrl: './assets/stratagems/supply_permit/support_weapons/BOM-30_Stone_Burner_Stratagem_Icon.svg',
+    code: '↓→↑↓↓',
   },
   {
     id: 'td-110-maelstrom',
@@ -2329,7 +2427,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Транспорт',
     typeEn: 'Vehicle Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/vehicles/TD-110_Maelstrom_Stratagem_Icon.png',
+    imageUrl: './assets/stratagems/supply_permit/vehicles/TD-110_Maelstrom_Stratagem_Icon.svg',
+    code: '←↓→↓←↓↑←→',
   },
   {
     id: 'm-102-gunner-frv',
@@ -2339,7 +2438,8 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Транспорт',
     typeEn: 'Vehicle Stratagem',
-    imageUrl: './assets/stratagems/supply_permit/vehicles/M-102_Gunner_FRV_Stratagem_Icon.png',
+    imageUrl: './assets/stratagems/supply_permit/vehicles/M-102_Gunner_FRV_Stratagem_Icon.svg',
+    code: '←↓→↓→↓↑',
   },
 
   // --- THROWABLES/SPECIAL ---
@@ -2351,7 +2451,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'warhammer',
     typeRu: 'Плавкомина',
     typeEn: 'Meltamine',
-    imageUrl: './assets/throwables/special/G-40-K_Meltamine_Throwable_Icon.png',
+    imageUrl: './assets/throwables/special/G-40-K_Meltamine_Throwable_Icon.webp',
   },
   {
     id: 'g-109-urchin',
@@ -2361,7 +2461,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'force-of-law',
     typeRu: 'Игольчатая граната',
     typeEn: 'Urchin Grenade',
-    imageUrl: './assets/throwables/special/G-109_Urchin_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-109_Urchin_Throwable_Render.webp',
   },
   {
     id: 'thermite-grenade',
@@ -2371,7 +2471,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'democratic',
     typeRu: 'Термитная граната',
     typeEn: 'Thermite Grenade',
-    imageUrl: './assets/throwables/special/G-123_Thermite_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-123_Thermite_Throwable_Render.webp',
   },
   {
     id: 'g-13-incendiary-impact',
@@ -2381,7 +2481,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'polar',
     typeRu: 'Зажигательная граната',
     typeEn: 'Incendiary Impact Grenade',
-    imageUrl: './assets/throwables/special/G-13_Incendiary_Impact_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-13_Incendiary_Impact_Throwable_Render.webp',
   },
   {
     id: 'g-142-pyrotech',
@@ -2391,7 +2491,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'masters-of-ceremony',
     typeRu: 'Сигнальная граната',
     typeEn: 'Pyrotech Grenade',
-    imageUrl: './assets/throwables/special/G-142_Pyrotech_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-142_Pyrotech_Throwable_Render.webp',
   },
   {
     id: 'impact-grenade',
@@ -2401,7 +2501,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Контактная граната',
     typeEn: 'Impact Grenade',
-    imageUrl: './assets/throwables/special/G-16_Impact_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-16_Impact_Throwable_Render.webp',
   },
   {
     id: 'stun-grenade',
@@ -2411,7 +2511,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'cutting',
     typeRu: 'Светошумовая граната',
     typeEn: 'Stun Grenade',
-    imageUrl: './assets/throwables/special/G-23_Stun_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-23_Stun_Throwable_Render.webp',
   },
   {
     id: 'g-31-arc',
@@ -2421,7 +2521,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'control-group',
     typeRu: 'Дуговая граната',
     typeEn: 'Arc Grenade',
-    imageUrl: './assets/throwables/special/G-31_ARC_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-31_ARC_Throwable_Render.webp',
   },
   {
     id: 'smoke-grenade',
@@ -2431,7 +2531,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Дымовая граната',
     typeEn: 'Smoke Grenade',
-    imageUrl: './assets/throwables/special/G-3_Smoke_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-3_Smoke_Throwable_Render.webp',
   },
   {
     id: 'g-48-giga',
@@ -2441,7 +2541,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'entrenched-division',
     typeRu: 'Тяжелая граната',
     typeEn: 'Heavy Grenade',
-    imageUrl: './assets/throwables/special/G-48_Giga_Grenade_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-48_Giga_Grenade_Throwable_Render.webp',
   },
   {
     id: 'g-4-gas',
@@ -2451,7 +2551,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'chemical',
     typeRu: 'Газовая граната',
     typeEn: 'Gas Grenade',
-    imageUrl: './assets/throwables/special/G-4_Gas_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-4_Gas_Throwable_Render.webp',
   },
   {
     id: 'g-50-seeker',
@@ -2461,7 +2561,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'freedom-servants',
     typeRu: 'Умная граната',
     typeEn: 'Seeker Grenade',
-    imageUrl: './assets/throwables/special/G-50_Seeker_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-50_Seeker_Throwable_Render.webp',
   },
   {
     id: 'g-89-smokescreen',
@@ -2471,7 +2571,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Дымовая завеса',
     typeEn: 'Smokescreen Grenade',
-    imageUrl: './assets/throwables/special/G-89_Smokescreen_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-89_Smokescreen_Throwable_Render.webp',
   },
   {
     id: 'g-sh-39-shield',
@@ -2481,7 +2581,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'siege-breakers',
     typeRu: 'Генераторный щит',
     typeEn: 'Shield Grenade',
-    imageUrl: './assets/throwables/special/G-SH-39_Shield_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-SH-39_Shield_Throwable_Render.webp',
   },
   {
     id: 'throwing-knife',
@@ -2491,7 +2591,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'viper',
     typeRu: 'Метательный нож',
     typeEn: 'Throwing Knife',
-    imageUrl: './assets/throwables/special/K-2_Throwing_Knife_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/K-2_Throwing_Knife_Throwable_Render.webp',
   },
   {
     id: 'tm-1-lure',
@@ -2501,7 +2601,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'redacted-regiment',
     typeRu: 'Мина-приманка',
     typeEn: 'Lure Mine',
-    imageUrl: './assets/throwables/special/TM-1_Lure_Mine_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/TM-1_Lure_Mine_Throwable_Render.webp',
   },
   {
     id: 'g-8-immolation',
@@ -2511,7 +2611,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'ironclad-democracy',
     typeRu: 'Зажигательная граната',
     typeEn: 'Incendiary Grenade',
-    imageUrl: './assets/throwables/special/G-8_Immolation_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-8_Immolation_Throwable_Render.webp',
   },
   {
     id: 'g-60-anti-tank-seeker',
@@ -2521,7 +2621,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'ironclad-democracy',
     typeRu: 'Умная граната',
     typeEn: 'Seeker Grenade',
-    imageUrl: './assets/throwables/special/G-60_Anti-Tank_Seeker_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-60_Anti-Tank_Seeker_Throwable_Render.webp',
   },
   {
     id: 'g-11-caltrops',
@@ -2531,7 +2631,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'scope-of-authority',
     typeRu: 'Специальная граната',
     typeEn: 'Special Weapon',
-    imageUrl: './assets/throwables/special/G-11_Caltrops_Throwable_Render.png',
+    imageUrl: './assets/throwables/special/G-11_Caltrops_Throwable_Render.webp',
   },
 
   // --- THROWABLES/STANDART ---
@@ -2543,7 +2643,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'steeled',
     typeRu: 'Зажигательная граната',
     typeEn: 'Incendiary Grenade',
-    imageUrl: './assets/throwables/standart/G-10_Incendiary_Throwable_Render.png',
+    imageUrl: './assets/throwables/standart/G-10_Incendiary_Throwable_Render.webp',
   },
   {
     id: 'high-explosive',
@@ -2553,7 +2653,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Фугасная граната',
     typeEn: 'High Explosive Grenade',
-    imageUrl: './assets/throwables/standart/G-12_High_Explosive_Throwable_Render.png',
+    imageUrl: './assets/throwables/standart/G-12_High_Explosive_Throwable_Render.webp',
   },
   {
     id: 'frag-grenade',
@@ -2563,7 +2663,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Осколочная граната',
     typeEn: 'Frag Grenade',
-    imageUrl: './assets/throwables/standart/G-6_Frag_Throwable_Render.png',
+    imageUrl: './assets/throwables/standart/G-6_Frag_Throwable_Render.webp',
   },
   {
     id: 'g-7-pineapple',
@@ -2573,7 +2673,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'dust-devils',
     typeRu: 'Осколочная граната',
     typeEn: 'Frag Grenade',
-    imageUrl: './assets/throwables/standart/G-7_Pineapple_Throwable_Render.png',
+    imageUrl: './assets/throwables/standart/G-7_Pineapple_Throwable_Render.webp',
   },
   {
     id: 'ted-63-dynamite',
@@ -2583,7 +2683,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'borderline-justice',
     typeRu: 'Взрывчатка',
     typeEn: 'Dynamite',
-    imageUrl: './assets/throwables/standart/TED-63_Dynamite_Throwable_Render.png',
+    imageUrl: './assets/throwables/standart/TED-63_Dynamite_Throwable_Render.webp',
   },
   {
     id: 'be-3-hive',
@@ -2593,7 +2693,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'helldrivers',
     typeRu: 'Осколочная граната',
     typeEn: 'Frag Grenade',
-    imageUrl: './assets/throwables/standart/BE-3_Hive_Throwable_Icon.png',
+    imageUrl: './assets/throwables/standart/BE-3_Hive_Throwable_Icon.webp',
   },
 
   // --- PRIMARY WEAPONS ---
@@ -2606,7 +2706,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'viper',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-23A_Liberator_Carbine_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-23A_Liberator_Carbine_Primary_Render.webp',
   },
   {
     id: 'liberator-concussive',
@@ -2616,7 +2716,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'steeled',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-23C_Liberator_Concussive_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-23C_Liberator_Concussive_Primary_Render.webp',
   },
   {
     id: 'liberator-penetrator',
@@ -2626,7 +2726,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-23P_Liberator_Penetrator_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-23P_Liberator_Penetrator_Primary_Render.webp',
   },
   {
     id: 'liberator',
@@ -2636,7 +2736,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-23_Liberator_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-23_Liberator_Primary_Render.webp',
   },
   {
     id: 'ar-2-coyote',
@@ -2646,7 +2746,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'dust-devils',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-2_Coyote_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-2_Coyote_Primary_Render.webp',
   },
   {
     id: 'ar-32-pacifier',
@@ -2656,7 +2756,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'force-of-law',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-32_Pacifier_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-32_Pacifier_Primary_Render.webp',
   },
   {
     id: 'suppressor-ar',
@@ -2666,7 +2766,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'redacted-regiment',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-59_Suppressor_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-59_Suppressor_Primary_Render.webp',
   },
   {
     id: 'tenderizer',
@@ -2676,7 +2776,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'polar',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-61_Tenderizer_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-61_Tenderizer_Primary_Render.webp',
   },
   {
     id: 'one-two-ar',
@@ -2686,7 +2786,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'python-commandos',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-GL-21_One_Two_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-GL-21_One_Two_Primary_Render.webp',
   },
   {
     id: 'adjudicator',
@@ -2696,7 +2796,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'democratic',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/BR-14_Adjudicator_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/BR-14_Adjudicator_Primary_Render.webp',
   },
   {
     id: 'ma5c-ar',
@@ -2706,7 +2806,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'halo',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/MA5C_Assault_Rifle_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/MA5C_Assault_Rifle_Primary_Render.webp',
   },
   {
     id: 'sta-52-ar',
@@ -2716,7 +2816,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'killzone',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/StA-52_Assault_Rifle_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/StA-52_Assault_Rifle_Primary_Render.webp',
   },
   // Energy
   {
@@ -2727,7 +2827,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'cutting',
     typeRu: 'Дуговое оружие',
     typeEn: 'Arc Weapon',
-    imageUrl: './assets/weapons/primary/energy/ARC-12_Blitzer_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/ARC-12_Blitzer_Primary_Render.webp',
   },
   {
     id: 'las-13-trident',
@@ -2737,7 +2837,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'siege-breakers',
     typeRu: 'Лазерный дробовик',
     typeEn: 'Laser Shotgun',
-    imageUrl: './assets/weapons/primary/energy/LAS-13_Trident_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/LAS-13_Trident_Primary_Render.webp',
   },
   {
     id: 'sickle',
@@ -2747,7 +2847,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'cutting',
     typeRu: 'Лазерное оружие',
     typeEn: 'Laser Weapon',
-    imageUrl: './assets/weapons/primary/energy/LAS-16_Sickle_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/LAS-16_Sickle_Primary_Render.webp',
   },
   {
     id: 'las-17-double-edge',
@@ -2757,7 +2857,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'freedom-servants',
     typeRu: 'Лазерное оружие',
     typeEn: 'Laser Weapon',
-    imageUrl: './assets/weapons/primary/energy/LAS-17_Double-Edge_Sickle_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/LAS-17_Double-Edge_Sickle_Primary_Render.webp',
   },
   {
     id: 'scythe',
@@ -2767,7 +2867,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Лазерное оружие',
     typeEn: 'Laser Weapon',
-    imageUrl: './assets/weapons/primary/energy/LAS-5_Scythe_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/LAS-5_Scythe_Primary_Render.webp',
   },
   {
     id: 'purifier',
@@ -2777,7 +2877,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'polar',
     typeRu: 'Плазменное оружие',
     typeEn: 'Plasma Weapon',
-    imageUrl: './assets/weapons/primary/energy/PLAS-101_Purifier_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/PLAS-101_Purifier_Primary_Render.webp',
   },
   {
     id: 'scorcher',
@@ -2787,7 +2887,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Плазменное оружие',
     typeEn: 'Plasma Weapon',
-    imageUrl: './assets/weapons/primary/energy/PLAS-1_Scorcher_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/PLAS-1_Scorcher_Primary_Render.webp',
   },
   {
     id: 'plas-39-accelerator',
@@ -2797,7 +2897,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'killzone',
     typeRu: 'Энергетическая винтовка',
     typeEn: 'Energy Rifle',
-    imageUrl: './assets/weapons/primary/energy/PLAS-39_Accelerator_Rifle_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/PLAS-39_Accelerator_Rifle_Primary_Render.webp',
   },
   {
     id: 'punisher-plasma',
@@ -2807,7 +2907,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'cutting',
     typeRu: 'Плазменный дробовик',
     typeEn: 'Plasma Shotgun',
-    imageUrl: './assets/weapons/primary/energy/SG-8P_Punisher_Plasma_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/SG-8P_Punisher_Plasma_Primary_Render.webp',
   },
   // Explosive
   {
@@ -2818,7 +2918,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'democratic',
     typeRu: 'Арбалет',
     typeEn: 'Explosive Crossbow',
-    imageUrl: './assets/weapons/primary/explosive/CB-9_Exploding_Crossbow_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/explosive/CB-9_Exploding_Crossbow_Primary_Render.webp',
   },
   {
     id: 'eruptor',
@@ -2828,7 +2928,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'democratic',
     typeRu: 'Болтовая винтовка',
     typeEn: 'Bolt-Action Rifle',
-    imageUrl: './assets/weapons/primary/explosive/R-36_Eruptor_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/explosive/R-36_Eruptor_Primary_Render.webp',
   },
   // Marksman Rifles 
   {
@@ -2839,7 +2939,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'warhammer',
     typeRu: 'Марксманская винтовка',
     typeEn: 'Marksman Rifle',
-    imageUrl: './assets/weapons/primary/marksman_rifles/R-40-K_Hot-Shot_Marksman_Rifle_Primary_Icon.png',
+    imageUrl: './assets/weapons/primary/marksman_rifles/R-40-K_Hot-Shot_Marksman_Rifle_Primary_Icon.webp',
   },
   {
     id: 'r-2124-constitution',
@@ -2849,7 +2949,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Марксманская винтовка',
     typeEn: 'Marksman Rifle',
-    imageUrl: './assets/weapons/primary/marksman_rifles/R-2124_Constitution_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/marksman_rifles/R-2124_Constitution_Primary_Render.webp',
   },
   {
     id: 'r-2-amendment',
@@ -2859,7 +2959,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'masters-of-ceremony',
     typeRu: 'Марксманская винтовка',
     typeEn: 'Marksman Rifle',
-    imageUrl: './assets/weapons/primary/marksman_rifles/R-2_Amendment_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/marksman_rifles/R-2_Amendment_Primary_Render.webp',
   },
   {
     id: 'r-4-hyena',
@@ -2869,7 +2969,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Марксманская винтовка',
     typeEn: 'Marksman Rifle',
-    imageUrl: './assets/weapons/primary/marksman_rifles/R-4_Hyena_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/marksman_rifles/R-4_Hyena_Primary_Render.webp',
   },
   {
     id: 'diligence-counter-sniper',
@@ -2879,7 +2979,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Марксманская винтовка',
     typeEn: 'Marksman Rifle',
-    imageUrl: './assets/weapons/primary/marksman_rifles/R-63CS_Diligence_Counter_Sniper_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/marksman_rifles/R-63CS_Diligence_Counter_Sniper_Primary_Render.webp',
   },
   {
     id: 'diligence',
@@ -2889,7 +2989,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Марксманская винтовка',
     typeEn: 'Marksman Rifle',
-    imageUrl: './assets/weapons/primary/marksman_rifles/R-63_Diligence_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/marksman_rifles/R-63_Diligence_Primary_Render.webp',
   },
   {
     id: 'r-6-deadeye',
@@ -2899,7 +2999,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'borderline-justice',
     typeRu: 'Марксманская винтовка',
     typeEn: 'Marksman Rifle',
-    imageUrl: './assets/weapons/primary/marksman_rifles/R-6_Deadeye_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/marksman_rifles/R-6_Deadeye_Primary_Render.webp',
   },
   {
     id: 'r-72-censor',
@@ -2909,7 +3009,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'redacted-regiment',
     typeRu: 'Марксманская винтовка',
     typeEn: 'Marksman Rifle',
-    imageUrl: './assets/weapons/primary/marksman_rifles/R-72_Censor_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/marksman_rifles/R-72_Censor_Primary_Render.webp',
   },
   // Shotgun
   {
@@ -2920,7 +3020,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Двуствольный дробовик',
     typeEn: 'Double-Barrel Shotgun',
-    imageUrl: './assets/weapons/primary/shotgun/DBS-2_Shotgun_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/shotgun/DBS-2_Shotgun_Primary_Render.webp',
   },
   {
     id: 'm90a-shotgun',
@@ -2930,7 +3030,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'halo',
     typeRu: 'Дробовик',
     typeEn: 'Shotgun',
-    imageUrl: './assets/weapons/primary/shotgun/M90A_Shotgun_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/shotgun/M90A_Shotgun_Primary_Render.webp',
   },
   {
     id: 'sg-20-halt',
@@ -2940,7 +3040,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'truth',
     typeRu: 'Дробовик',
     typeEn: 'Shotgun',
-    imageUrl: './assets/weapons/primary/shotgun/SG-20_Halt_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/shotgun/SG-20_Halt_Primary_Render.webp',
   },
   {
     id: 'breaker-incendiary',
@@ -2950,7 +3050,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'steeled',
     typeRu: 'Автоматический дробовик',
     typeEn: 'Automatic Shotgun',
-    imageUrl: './assets/weapons/primary/shotgun/SG-225IE_Breaker_Incendiary_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/shotgun/SG-225IE_Breaker_Incendiary_Primary_Render.webp',
   },
   {
     id: 'breaker-spray-pray',
@@ -2960,7 +3060,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Автоматический дробовик',
     typeEn: 'Automatic Shotgun',
-    imageUrl: './assets/weapons/primary/shotgun/SG-225SP_Breaker_Spray&Pray_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/shotgun/SG-225SP_Breaker_Spray&Pray_Primary_Render.webp',
   },
   {
     id: 'breaker',
@@ -2970,7 +3070,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Автоматический дробовик',
     typeEn: 'Automatic Shotgun',
-    imageUrl: './assets/weapons/primary/shotgun/SG-225_Breaker_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/shotgun/SG-225_Breaker_Primary_Render.webp',
   },
   {
     id: 'cookout',
@@ -2980,7 +3080,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'flame',
     typeRu: 'Помповый дробовик',
     typeEn: 'Pump-Action Shotgun',
-    imageUrl: './assets/weapons/primary/shotgun/SG-451_Cookout_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/shotgun/SG-451_Cookout_Primary_Render.webp',
   },
   {
     id: 'slugger',
@@ -2990,7 +3090,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Помповый дробовик',
     typeEn: 'Pump-Action Shotgun',
-    imageUrl: './assets/weapons/primary/shotgun/SG-8S_Slugger_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/shotgun/SG-8S_Slugger_Primary_Render.webp',
   },
   {
     id: 'punisher',
@@ -3000,7 +3100,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Помповый дробовик',
     typeEn: 'Pump-Action Shotgun',
-    imageUrl: './assets/weapons/primary/shotgun/SG-8_Punisher_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/shotgun/SG-8_Punisher_Primary_Render.webp',
   },
   {
     id: 'sg-97-sweeper',
@@ -3010,7 +3110,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Дробовик',
     typeEn: 'Shotgun',
-    imageUrl: './assets/weapons/primary/shotgun/SG-97_Shotgun_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/shotgun/SG-97_Shotgun_Primary_Render.webp',
   },
   // Smg
   {
@@ -3021,7 +3121,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'halo',
     typeRu: 'Пистолет-пулемет',
     typeEn: 'Submachine Gun',
-    imageUrl: './assets/weapons/primary/smg/M7S_SMG_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/smg/M7S_SMG_Primary_Render.webp',
   },
   {
     id: 'knight',
@@ -3031,7 +3131,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Пистолет-пулемет',
     typeEn: 'Submachine Gun',
-    imageUrl: './assets/weapons/primary/smg/MP-98_Knight_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/smg/MP-98_Knight_Primary_Render.webp',
   },
   {
     id: 'smg-203-gallant',
@@ -3041,7 +3141,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'exo',
     typeRu: 'Пистолет-пулемет',
     typeEn: 'Submachine Gun',
-    imageUrl: './assets/weapons/primary/smg/SMG-203_Gallant_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/smg/SMG-203_Gallant_Primary_Render.webp',
   },
   {
     id: 'smg-32-reprimand',
@@ -3051,7 +3151,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'truth',
     typeRu: 'Пистолет-пулемет',
     typeEn: 'Submachine Gun',
-    imageUrl: './assets/weapons/primary/smg/SMG-32_Reprimand_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/smg/SMG-32_Reprimand_Primary_Render.webp',
   },
   {
     id: 'defender',
@@ -3061,7 +3161,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Пистолет-пулемет',
     typeEn: 'Submachine Gun',
-    imageUrl: './assets/weapons/primary/smg/SMG-37_Defender_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/smg/SMG-37_Defender_Primary_Render.webp',
   },
   {
     id: 'pummeler',
@@ -3071,7 +3171,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'polar',
     typeRu: 'Пистолет-пулемет',
     typeEn: 'Submachine Gun',
-    imageUrl: './assets/weapons/primary/smg/SMG-72_Pummeler_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/smg/SMG-72_Pummeler_Primary_Render.webp',
   },
   {
     id: 'sta-11-smg',
@@ -3081,7 +3181,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'killzone',
     typeRu: 'Пистолет-пулемет',
     typeEn: 'Submachine Gun',
-    imageUrl: './assets/weapons/primary/smg/StA-11_SMG_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/smg/StA-11_SMG_Primary_Render.webp',
   },
   // Special
   {
@@ -3092,7 +3192,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'flame',
     typeRu: 'Персональный огнемет',
     typeEn: 'Flamethrower',
-    imageUrl: './assets/weapons/primary/special/FLAM-66_Torcher_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/special/FLAM-66_Torcher_Primary_Render.webp',
   },
   {
     id: 'dominator',
@@ -3102,7 +3202,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'steeled',
     typeRu: 'Реактивное оружие',
     typeEn: 'Jet-Assisted Weapon',
-    imageUrl: './assets/weapons/primary/special/JAR-5_Dominator_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/special/JAR-5_Dominator_Primary_Render.webp',
   },
   {
     id: 'vg-70-variable',
@@ -3112,7 +3212,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'control-group',
     typeRu: 'Специальное оружие',
     typeEn: 'Special Weapon',
-    imageUrl: './assets/weapons/primary/special/VG-70_Variable_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/special/VG-70_Variable_Primary_Render.webp',
   },
   {
     id: 'smg-flam-34-stoker',
@@ -3122,7 +3222,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'entrenched-division',
     typeRu: 'Пистолет-пулемет',
     typeEn: 'Submachine Gun',
-    imageUrl: './assets/weapons/primary/smg/SMGFLAM-34_Stoker_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/smg/SMGFLAM-34_Stoker_Primary_Render.webp',
   },
   {
     id: 'ar-11-arbitrator',
@@ -3132,7 +3232,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'ironclad-democracy',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-11_Arbitrator_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-11_Arbitrator_Primary_Render.webp',
   },
   {
     id: 'ar-23l-liberator-legacy',
@@ -3142,7 +3242,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Штурмовая винтовка',
     typeEn: 'Assault Rifle',
-    imageUrl: './assets/weapons/primary/assault_rifles/AR-23L_Liberator_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/assault_rifles/AR-23L_Liberator_Primary_Render.webp',
   },
   {
     id: 'r-40-sightliner',
@@ -3152,7 +3252,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'scope-of-authority',
     typeRu: 'Марксманская винтовка',
     typeEn: 'Marksman Rifle',
-    imageUrl: './assets/weapons/primary/marksman_rifles/R-40_Sightliner_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/marksman_rifles/R-40_Sightliner_Primary_Render.webp',
   },
   {
     id: 'gl-15-evictor',
@@ -3162,7 +3262,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'ironclad-democracy',
     typeRu: 'Взрывчатка',
     typeEn: 'Special Weapon',
-    imageUrl: './assets/weapons/primary/explosive/GL-15_Evictor_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/explosive/GL-15_Evictor_Primary_Render.webp',
   },
   {
     id: 'las-12-sai',
@@ -3172,7 +3272,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Энергетическая винтовка',
     typeEn: 'Energy Rifle',
-    imageUrl: './assets/weapons/primary/energy/LAS-12_Sai_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/LAS-12_Sai_Primary_Render.webp',
   },
   {
     id: 'las-22-shear',
@@ -3182,7 +3282,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'helldrivers',
     typeRu: 'Энергетическая винтовка',
     typeEn: 'Energy Rifle',
-    imageUrl: './assets/weapons/primary/energy/LAS-22_Shear_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/LAS-22_Shear_Primary_Render.webp',
   },
   {
     id: 'ce-96-lasgun',
@@ -3192,7 +3292,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'desert-legionnaires',
     typeRu: 'Энергетическая винтовка',
     typeEn: 'Energy Rifle',
-    imageUrl: './assets/weapons/primary/energy/CE-96_Lasgun_Primary_Render.png',
+    imageUrl: './assets/weapons/primary/energy/CE-96_Lasgun_Primary_Render.webp',
   },
 
   // --- SECONDARY WEAPONS ---
@@ -3205,7 +3305,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'urban-legends',
     typeRu: 'Холодное оружие ближнего боя',
     typeEn: 'Melee Weapon',
-    imageUrl: './assets/weapons/secondary/melee/CQC-19_Stun_Lance_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/melee/CQC-19_Stun_Lance_Secondary_Render.webp',
   },
   {
     id: 'melee-saber',
@@ -3215,7 +3315,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'masters-of-ceremony',
     typeRu: 'Холодное оружие ближнего боя',
     typeEn: 'Melee Weapon',
-    imageUrl: './assets/weapons/secondary/melee/CQC-2_Saber_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/melee/CQC-2_Saber_Secondary_Render.webp',
   },
   {
     id: 'cqc-30-stun-baton',
@@ -3225,7 +3325,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Холодное оружие ближнего боя',
     typeEn: 'Melee Weapon',
-    imageUrl: './assets/weapons/secondary/melee/CQC-30_Stun_Baton_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/melee/CQC-30_Stun_Baton_Secondary_Render.webp',
   },
   {
     id: 'cqc-42-machete',
@@ -3235,7 +3335,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Холодное оружие ближнего боя',
     typeEn: 'Melee Weapon',
-    imageUrl: './assets/weapons/secondary/melee/CQC-42_Machete_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/melee/CQC-42_Machete_Secondary_Render.webp',
   },
   {
     id: 'cqc-5-hatchet',
@@ -3245,7 +3345,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Холодное оружие ближнего боя',
     typeEn: 'Melee Weapon',
-    imageUrl: './assets/weapons/secondary/melee/CQC-5_Combat_Hatchet_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/melee/CQC-5_Combat_Hatchet_Secondary_Render.webp',
   },
   {
     id: 'cqc-73-entrenchment',
@@ -3255,7 +3355,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'entrenched-division',
     typeRu: 'Холодное оружие ближнего боя',
     typeEn: 'Melee Weapon',
-    imageUrl: './assets/weapons/secondary/melee/CQC-73_Entrenchment_Tool_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/melee/CQC-73_Entrenchment_Tool_Secondary_Render.webp',
   },
   // Pistols
   {
@@ -3266,7 +3366,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'warhammer',
     typeRu: 'Пистолет',
     typeEn: 'Pistol',
-    imageUrl: './assets/weapons/secondary/pistols/P-40-K_Bolt_Pistol_Secondary_Icon.png',
+    imageUrl: './assets/weapons/secondary/pistols/P-40-K_Bolt_Pistol_Secondary_Icon.webp',
   },
   {
     id: 'm6c-socom',
@@ -3276,7 +3376,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'halo',
     typeRu: 'Пистолет',
     typeEn: 'Pistol',
-    imageUrl: './assets/weapons/secondary/pistols/M6C-SOCOM_Pistol_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/pistols/M6C-SOCOM_Pistol_Secondary_Render.webp',
   },
   {
     id: 'verdict',
@@ -3286,7 +3386,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'polar',
     typeRu: 'Пистолет',
     typeEn: 'Pistol',
-    imageUrl: './assets/weapons/secondary/pistols/P-113_Verdict_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/pistols/P-113_Verdict_Secondary_Render.webp',
   },
   {
     id: 'redeemer',
@@ -3296,7 +3396,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Автоматический пистолет',
     typeEn: 'Automatic Pistol',
-    imageUrl: './assets/weapons/secondary/pistols/P-19_Redeemer_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/pistols/P-19_Redeemer_Secondary_Render.webp',
   },
   {
     id: 'peacemaker',
@@ -3306,7 +3406,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'default',
     typeRu: 'Полуавтоматический пистолет',
     typeEn: 'Pistol',
-    imageUrl: './assets/weapons/secondary/pistols/P-2_Peacemaker_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/pistols/P-2_Peacemaker_Secondary_Render.webp',
   },
   {
     id: 'senator',
@@ -3316,7 +3416,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'steeled',
     typeRu: 'Револьвер',
     typeEn: 'Revolver',
-    imageUrl: './assets/weapons/secondary/pistols/P-4_Senator_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/pistols/P-4_Senator_Secondary_Render.webp',
   },
   {
     id: 'p-69-veto',
@@ -3326,7 +3426,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'entrenched-division',
     typeRu: 'Пистолет',
     typeEn: 'Pistol',
-    imageUrl: './assets/weapons/secondary/pistols/P-69_Veto_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/pistols/P-69_Veto_Secondary_Render.webp',
   },
   {
     id: 'p-92-warrant',
@@ -3336,7 +3436,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'superstore',
     typeRu: 'Пистолет',
     typeEn: 'Pistol',
-    imageUrl: './assets/weapons/secondary/pistols/P-92_Warrant_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/pistols/P-92_Warrant_Secondary_Render.webp',
   },
   // Special
   {
@@ -3347,7 +3447,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'freedom-servants',
     typeRu: 'Гранатометный пистолет',
     typeEn: 'Grenade Pistol',
-    imageUrl: './assets/weapons/secondary/special/GP-20_Ultimatum_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/GP-20_Ultimatum_Secondary_Render.webp',
   },
   {
     id: 'grenade-pistol',
@@ -3357,7 +3457,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'democratic',
     typeRu: 'Гранатометный пистолет',
     typeEn: 'Grenade Pistol',
-    imageUrl: './assets/weapons/secondary/special/GP-31_Grenade_Pistol_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/GP-31_Grenade_Pistol_Secondary_Render.webp',
   },
   {
     id: 'las-58-talon',
@@ -3367,7 +3467,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'borderline-justice',
     typeRu: 'Энергетический пистолет',
     typeEn: 'Laser Pistol',
-    imageUrl: './assets/weapons/secondary/special/LAS-58_Talon_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/LAS-58_Talon_Secondary_Render.webp',
   },
   {
     id: 'dagger',
@@ -3377,7 +3477,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'cutting',
     typeRu: 'Лазерный пистолет',
     typeEn: 'Laser Pistol',
-    imageUrl: './assets/weapons/secondary/special/LAS-7_Dagger_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/LAS-7_Dagger_Secondary_Render.webp',
   },
   {
     id: 'stim-pistol',
@@ -3387,7 +3487,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'chemical',
     typeRu: 'Вспомогательный пистолет',
     typeEn: 'Support Pistol',
-    imageUrl: './assets/weapons/secondary/special/P-11_Stim_Pistol_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/P-11_Stim_Pistol_Secondary_Render.webp',
   },
   {
     id: 'p-33-missile-pistol',
@@ -3397,7 +3497,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'exo',
     typeRu: 'Ракетный пистолет',
     typeEn: 'Missile Pistol',
-    imageUrl: './assets/weapons/secondary/special/P-33_Missile_Pistol_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/P-33_Missile_Pistol_Secondary_Render.webp',
   },
   {
     id: 'p-35-reeducator',
@@ -3407,7 +3507,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'redacted-regiment',
     typeRu: 'Пистолет',
     typeEn: 'Pistol',
-    imageUrl: './assets/weapons/secondary/special/P-35_Re-Educator_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/P-35_Re-Educator_Secondary_Render.webp',
   },
   {
     id: 'crisper',
@@ -3417,7 +3517,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'flame',
     typeRu: 'Карманный огнемет',
     typeEn: 'Pocket Flamethrower',
-    imageUrl: './assets/weapons/secondary/special/P-72_Crisper_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/P-72_Crisper_Secondary_Render.webp',
   },
   {
     id: 'loyalist',
@@ -3427,7 +3527,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'truth',
     typeRu: 'Плазменный пистолет',
     typeEn: 'Plasma Pistol',
-    imageUrl: './assets/weapons/secondary/special/PLAS-15_Loyalist_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/PLAS-15_Loyalist_Secondary_Render.webp',
   },
   {
     id: 'bushwhacker',
@@ -3437,7 +3537,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'viper',
     typeRu: 'Обрез дробовика',
     typeEn: 'Shotgun Pistol',
-    imageUrl: './assets/weapons/secondary/special/SG-22_Bushwhacker_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/SG-22_Bushwhacker_Secondary_Render.webp',
   },
   {
     id: 'p-44-mist',
@@ -3447,7 +3547,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'scope-of-authority',
     typeRu: 'Пистолет',
     typeEn: 'Pistol',
-    imageUrl: './assets/weapons/secondary/pistols/P-44_Mist_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/pistols/P-44_Mist_Secondary_Render.webp',
   },
   {
     id: 'cqc-63-crysknife',
@@ -3457,7 +3557,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'desert-legionnaires',
     typeRu: 'Холодное оружие ближнего боя',
     typeEn: 'Melee Weapon',
-    imageUrl: './assets/weapons/secondary/melee/CQC-63_Crysknife_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/melee/CQC-63_Crysknife_Secondary_Render.webp',
   },
   {
     id: 'p-34-breacher',
@@ -3467,7 +3567,7 @@ export const ITEMS: LoadoutItem[] = [
     warbond: 'ironclad-democracy',
     typeRu: 'Специальное оружие',
     typeEn: 'Special Weapon',
-    imageUrl: './assets/weapons/secondary/special/P-34_Breacher_Secondary_Render.png',
+    imageUrl: './assets/weapons/secondary/special/P-34_Breacher_Secondary_Render.webp',
   },
 
   // --- CAPES ---

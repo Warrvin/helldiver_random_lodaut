@@ -21,10 +21,36 @@ import {
   Dices,
   Lock,
   Unlock,
-  RefreshCw
+  RefreshCw,
+  Volume2,
+  VolumeX,
+  Undo2,
+  Redo2
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ITEMS, WARBONDS, LoadoutItem, Warbond } from './data';
+import { sound } from './sound';
+
+type LoadoutState = {
+  primary: LoadoutItem | null;
+  secondary: LoadoutItem | null;
+  throwable: LoadoutItem | null;
+  armor: LoadoutItem | null;
+  stratagems: LoadoutItem[];
+  booster: LoadoutItem | null;
+};
+
+type LockedSlotsState = {
+  primary: boolean;
+  secondary: boolean;
+  throwable: boolean;
+  armor: boolean;
+  booster: boolean;
+  stratagems: [boolean, boolean, boolean, boolean];
+};
+
+const STORAGE_KEYS_KEY = 'hd2_enabled_keys_v2';
+const STORAGE_SOUND_KEY = 'hd2_sound_enabled_v1';
 
 export default function App() {
   // Enabled keys state (warbonds, slots, constraints, legacy filters)
@@ -33,27 +59,42 @@ export default function App() {
   const [copied, setCopied] = useState(false);
   const [showFilters, setShowFilters] = useState(true);
   const [isUltraRandom, setIsUltraRandom] = useState(false);
+  const [soundEnabled, setSoundEnabled] = useState<boolean>(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_SOUND_KEY);
+      return saved === null ? true : saved === 'true';
+    } catch {
+      return true;
+    }
+  });
 
   // Active loadout state
-  const [loadout, setLoadout] = useState<{
-    primary: LoadoutItem | null;
-    secondary: LoadoutItem | null;
-    throwable: LoadoutItem | null;
-    armor: LoadoutItem | null;
-    helmet: LoadoutItem | null;
-    cape: LoadoutItem | null;
-    stratagems: LoadoutItem[];
-    booster: LoadoutItem | null;
-  }>({
+  const [loadout, setLoadout] = useState<LoadoutState>({
     primary: null,
     secondary: null,
     throwable: null,
     armor: null,
-    helmet: null,
-    cape: null,
     stratagems: [],
     booster: null,
   });
+
+  // Per-slot lock state (including individual stratagem slots)
+  const [lockedSlots, setLockedSlots] = useState<LockedSlotsState>({
+    primary: false,
+    secondary: false,
+    throwable: false,
+    armor: false,
+    booster: false,
+    stratagems: [false, false, false, false],
+  });
+
+  // Roll history (Undo / Redo)
+  const [history, setHistory] = useState<LoadoutState[]>([]);
+  const [historyIndex, setHistoryIndex] = useState<number>(-1);
+  const loadoutRef = useRef<LoadoutState>(loadout);
+  loadoutRef.current = loadout;
+  const lockedRef = useRef<LockedSlotsState>(lockedSlots);
+  lockedRef.current = lockedSlots;
 
   const ALL_KEYS = [
     ...WARBONDS.map(w => w.id),
@@ -63,7 +104,7 @@ export default function App() {
     "loadout-throwable", "singlebackpack", "singlesupport"
   ];
 
-  // Load URL state on mount
+  // Load URL state or localStorage on mount
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const sParam = params.get('s');
@@ -79,10 +120,21 @@ export default function App() {
       } catch (e) {
         console.error("Ошибка парсинга URL параметров:", e);
       }
+    } else {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEYS_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed)) loadedKeys = parsed;
+        }
+      } catch {}
     }
     
     setEnabledKeys(loadedKeys);
-    triggerRandomization(loadedKeys);
+    const initial = computeRandomLoadout(loadoutRef.current, loadedKeys, false, lockedRef.current);
+    setLoadout(initial);
+    setHistory([initial]);
+    setHistoryIndex(0);
   }, []);
 
  // 1. Функция получения случайного индекса с защитой от предсказуемости
@@ -164,90 +216,142 @@ export default function App() {
     return result;
   };
 
-  // The actual randomized generator function
-  const triggerRandomization = (keys: string[], forceUltra: boolean = isUltraRandom) => {
-    setLoadout(prev => {
-      const newLoadout = { ...prev };
+  const computeRandomLoadout = (
+    prev: LoadoutState,
+    keys: string[],
+    forceUltra: boolean,
+    locks: LockedSlotsState
+  ): LoadoutState => {
+    const newLoadout: LoadoutState = { ...prev, stratagems: [...prev.stratagems] };
 
-      // Helper to check if item is enabled based on active keys or ultra random mode
-      const isItemEnabled = (item: LoadoutItem) => {
-        if (forceUltra) return true; // Ultra Random ignores warbond filters
-        return keys.includes(item.warbond);
-      };
+    const isItemEnabled = (item: LoadoutItem) => {
+      if (forceUltra) return true;
+      return keys.includes(item.warbond);
+    };
 
-      // 1. Primary Weapon
+    if (!locks.primary) {
       if (keys.includes('loadout-primary') || forceUltra) {
         const pool = ITEMS.filter(i => i.category === 'primary' && isItemEnabled(i));
         newLoadout.primary = selectRandom(pool, ITEMS.find(i => i.id === 'liberator')!);
       } else if (!newLoadout.primary) {
         newLoadout.primary = ITEMS.find(i => i.id === 'liberator')!;
       }
+    }
 
-      // 2. Secondary Weapon
+    if (!locks.secondary) {
       if (keys.includes('loadout-secondary') || forceUltra) {
         const pool = ITEMS.filter(i => i.category === 'secondary' && isItemEnabled(i));
         newLoadout.secondary = selectRandom(pool, ITEMS.find(i => i.id === 'peacemaker')!);
       } else if (!newLoadout.secondary) {
         newLoadout.secondary = ITEMS.find(i => i.id === 'peacemaker')!;
       }
+    }
 
-      // 3. Throwable
+    if (!locks.throwable) {
       if (keys.includes('loadout-throwable') || forceUltra) {
         const pool = ITEMS.filter(i => i.category === 'throwable' && isItemEnabled(i));
         newLoadout.throwable = selectRandom(pool, ITEMS.find(i => i.id === 'high-explosive')!);
       } else if (!newLoadout.throwable) {
         newLoadout.throwable = ITEMS.find(i => i.id === 'high-explosive')!;
       }
+    }
 
-      // 4. Armor Suite (Armor, Helmet, Cape)
+    if (!locks.armor) {
       if (keys.includes('loadout-armor') || forceUltra) {
         const armorPool = ITEMS.filter(i => i.category === 'armor' && isItemEnabled(i));
         newLoadout.armor = selectRandom(armorPool, ITEMS.find(i => i.id === 'b-01-tactical')!);
-
-        const helmetPool = ITEMS.filter(i => i.category === 'helmet' && isItemEnabled(i));
-        newLoadout.helmet = selectRandom(helmetPool, ITEMS.find(i => i.id === 'b-01-tactical-helmet')!);
-
-        const capePool = ITEMS.filter(i => i.category === 'cape' && isItemEnabled(i));
-        newLoadout.cape = selectRandom(capePool, ITEMS.find(i => i.id === 'will-of-people')!);
-      } else {
-        if (!newLoadout.armor) newLoadout.armor = ITEMS.find(i => i.id === 'b-01-tactical')!;
-        if (!newLoadout.helmet) newLoadout.helmet = ITEMS.find(i => i.id === 'b-01-tactical-helmet')!;
-        if (!newLoadout.cape) newLoadout.cape = ITEMS.find(i => i.id === 'will-of-people')!;
+      } else if (!newLoadout.armor) {
+        newLoadout.armor = ITEMS.find(i => i.id === 'b-01-tactical')!;
       }
+    }
 
-      // 5. Booster
+    if (!locks.booster) {
       if (keys.includes('loadout-booster') || forceUltra) {
         const pool = ITEMS.filter(i => i.category === 'booster' && isItemEnabled(i));
         newLoadout.booster = selectRandom(pool, ITEMS.find(i => i.id === 'booster-space-optimization')!);
       } else if (!newLoadout.booster) {
         newLoadout.booster = ITEMS.find(i => i.id === 'booster-space-optimization')!;
       }
+    }
 
-      // 6. Stratagems
-      let stratPool: LoadoutItem[] = [];
-      if (keys.includes('loadout-support') || forceUltra) {
-        stratPool.push(...ITEMS.filter(i => i.category === 'support' && isItemEnabled(i)));
-      }
-      if (keys.includes('loadout-backpack') || forceUltra) {
-        stratPool.push(...ITEMS.filter(i => i.category === 'backpack' && isItemEnabled(i)));
-      }
-      if (keys.includes('loadout-offensive') || forceUltra) {
-        stratPool.push(...ITEMS.filter(i => i.category === 'offensive' && isItemEnabled(i)));
-      }
-      if (keys.includes('loadout-defensive') || forceUltra) {
-        stratPool.push(...ITEMS.filter(i => i.category === 'defensive' && isItemEnabled(i)));
+    let stratPool: LoadoutItem[] = [];
+    if (keys.includes('loadout-support') || forceUltra) {
+      stratPool.push(...ITEMS.filter(i => i.category === 'support' && isItemEnabled(i)));
+    }
+    if (keys.includes('loadout-backpack') || forceUltra) {
+      stratPool.push(...ITEMS.filter(i => i.category === 'backpack' && isItemEnabled(i)));
+    }
+    if (keys.includes('loadout-offensive') || forceUltra) {
+      stratPool.push(...ITEMS.filter(i => i.category === 'offensive' && isItemEnabled(i)));
+    }
+    if (keys.includes('loadout-defensive') || forceUltra) {
+      stratPool.push(...ITEMS.filter(i => i.category === 'defensive' && isItemEnabled(i)));
+    }
+
+    if (stratPool.length > 0) {
+      const singleSupport = forceUltra ? false : keys.includes('singlesupport');
+      const singleBackpack = forceUltra ? false : keys.includes('singlebackpack');
+      const resultStrats: (LoadoutItem | null)[] = [null, null, null, null];
+      const usedIds = new Set<string>();
+      let supportUsed = false;
+      let backpackUsed = false;
+
+      for (let i = 0; i < 4; i++) {
+        if (locks.stratagems[i] && prev.stratagems[i]) {
+          const lockedItem = prev.stratagems[i];
+          resultStrats[i] = lockedItem;
+          usedIds.add(lockedItem.id);
+          if (lockedItem.category === 'support') supportUsed = true;
+          if (lockedItem.category === 'backpack') backpackUsed = true;
+        }
       }
 
-      if (stratPool.length > 0) {
-        const singleSupport = forceUltra ? false : keys.includes('singlesupport');
-        const singleBackpack = forceUltra ? false : keys.includes('singlebackpack');
-        newLoadout.stratagems = rollStratagems(stratPool, 4, singleSupport, singleBackpack);
-      } else if (newLoadout.stratagems.length === 0) {
-        newLoadout.stratagems = ITEMS.filter(i => i.category === 'offensive').slice(0, 4);
-      }
+      const unlockedIndices = [0, 1, 2, 3].filter(i => resultStrats[i] === null);
+      const availablePool = stratPool.filter(item => !usedIds.has(item.id));
+      const shuffled = shuffleArray(availablePool.length > 0 ? availablePool : stratPool);
 
-      return newLoadout;
+      for (const idx of unlockedIndices) {
+        let picked: LoadoutItem | undefined;
+        for (const cand of shuffled) {
+          if (usedIds.has(cand.id)) continue;
+          if (cand.category === 'support' && singleSupport && supportUsed) continue;
+          if (cand.category === 'backpack' && singleBackpack && backpackUsed) continue;
+          picked = cand;
+          break;
+        }
+        if (!picked) {
+          picked = shuffled.find(c => !usedIds.has(c.id)) || shuffled[0];
+        }
+        if (picked) {
+          resultStrats[idx] = picked;
+          usedIds.add(picked.id);
+          if (picked.category === 'support') supportUsed = true;
+          if (picked.category === 'backpack') backpackUsed = true;
+        }
+      }
+      newLoadout.stratagems = resultStrats.filter((s): s is LoadoutItem => s !== null);
+    } else if (newLoadout.stratagems.length === 0) {
+      newLoadout.stratagems = ITEMS.filter(i => i.category === 'offensive').slice(0, 4);
+    }
+
+    return newLoadout;
+  };
+
+  const pushHistory = (entry: LoadoutState) => {
+    setHistory(prev => {
+      const sliced = prev.slice(0, historyIndex + 1);
+      const next = [...sliced, entry].slice(-15);
+      setHistoryIndex(next.length - 1);
+      return next;
     });
+  };
+
+  const triggerRandomization = (keys: string[], forceUltra: boolean = isUltraRandom, recordHistory = false) => {
+    const next = computeRandomLoadout(loadoutRef.current, keys, forceUltra, lockedRef.current);
+    setLoadout(next);
+    if (recordHistory) {
+      pushHistory(next);
+    }
   };
 
   const rerollSlot = (category: string, index?: number) => {
@@ -333,20 +437,67 @@ export default function App() {
     setIsRolling(true);
 
     let rollCount = 0;
-    const maxRolls = 12;
+    const maxRolls = 10;
 
     const interval = setInterval(() => {
-      triggerRandomization(enabledKeys);
+      triggerRandomization(enabledKeys, isUltraRandom, false);
+      sound.tick(soundEnabled);
       rollCount++;
       if (rollCount >= maxRolls) {
         clearInterval(interval);
         setIsRolling(false);
-        triggerRandomization(enabledKeys);
+        triggerRandomization(enabledKeys, isUltraRandom, true);
+        sound.confirm(soundEnabled);
       }
-    }, 65);
+    }, 60);
+  };
+
+  const toggleSlotLock = (slot: keyof Omit<LockedSlotsState, 'stratagems'>) => {
+    setLockedSlots(prev => {
+      const nextVal = !prev[slot];
+      sound.lock(soundEnabled, nextVal);
+      return { ...prev, [slot]: nextVal };
+    });
+  };
+
+  const toggleStratagemLock = (index: number) => {
+    setLockedSlots(prev => {
+      const nextStrats: [boolean, boolean, boolean, boolean] = [...prev.stratagems] as [boolean, boolean, boolean, boolean];
+      nextStrats[index] = !nextStrats[index];
+      sound.lock(soundEnabled, nextStrats[index]);
+      return { ...prev, stratagems: nextStrats };
+    });
+  };
+
+  const handleUndo = () => {
+    if (historyIndex <= 0) return;
+    const nextIdx = historyIndex - 1;
+    setHistoryIndex(nextIdx);
+    setLoadout(history[nextIdx]);
+    sound.click(soundEnabled);
+  };
+
+  const handleRedo = () => {
+    if (historyIndex >= history.length - 1) return;
+    const nextIdx = historyIndex + 1;
+    setHistoryIndex(nextIdx);
+    setLoadout(history[nextIdx]);
+    sound.click(soundEnabled);
+  };
+
+  const toggleSound = () => {
+    setSoundEnabled(prev => {
+      const next = !prev;
+      try {
+        localStorage.setItem(STORAGE_SOUND_KEY, String(next));
+      } catch {}
+      if (next) sound.click(true);
+      return next;
+    });
   };
 
   const toggleKey = (key: string) => {
+    sound.click(soundEnabled);
     setEnabledKeys(prev => {
       const next = prev.includes(key) ? prev.filter(k => k !== key) : [...prev, key];
       updateUrl(next);
@@ -355,6 +506,9 @@ export default function App() {
   };
 
   const updateUrl = (keys: string[]) => {
+    try {
+      localStorage.setItem(STORAGE_KEYS_KEY, JSON.stringify(keys));
+    } catch {}
     const sObject = {
       v: 2,
       c: keys,
@@ -470,8 +624,8 @@ export default function App() {
               onClick={() => {
                 const newVal = !isUltraRandom;
                 setIsUltraRandom(newVal);
-                // Trigger a roll with the new mode to immediately show the effect
-                triggerRandomization(enabledKeys, newVal);
+                sound.click(soundEnabled);
+                triggerRandomization(enabledKeys, newVal, true);
               }}
               className={`px-6 py-5 border text-xs font-black uppercase tracking-widest flex items-center justify-center gap-2.5 transition-all relative overflow-hidden cursor-pointer sm:min-w-[210px] ${
                 isUltraRandom 
@@ -495,7 +649,40 @@ export default function App() {
             </button>
           </div>
 
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
+            {/* HISTORY UNDO / REDO */}
+            <div className="flex border border-neutral-800 bg-neutral-950">
+              <button
+                onClick={handleUndo}
+                disabled={historyIndex <= 0}
+                className="px-3.5 py-5 hover:bg-neutral-900 text-neutral-300 disabled:text-neutral-700 disabled:cursor-not-allowed cursor-pointer transition-colors border-r border-neutral-800"
+                title="Предыдущая сборка"
+              >
+                <Undo2 className="w-4 h-4" />
+              </button>
+              <button
+                onClick={handleRedo}
+                disabled={historyIndex >= history.length - 1}
+                className="px-3.5 py-5 hover:bg-neutral-900 text-neutral-300 disabled:text-neutral-700 disabled:cursor-not-allowed cursor-pointer transition-colors"
+                title="Следующая сборка"
+              >
+                <Redo2 className="w-4 h-4" />
+              </button>
+            </div>
+
+            {/* SOUND TOGGLE */}
+            <button
+              onClick={toggleSound}
+              className={`px-4 py-5 border text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer transition-colors ${
+                soundEnabled
+                  ? 'bg-neutral-950 hover:bg-neutral-900 border-neutral-800 text-[#FFE000]'
+                  : 'bg-neutral-950 hover:bg-neutral-900 border-neutral-800 text-neutral-600'
+              }`}
+              title={soundEnabled ? 'Выключить звуки терминала' : 'Включить звуки терминала'}
+            >
+              {soundEnabled ? <Volume2 className="w-4 h-4" /> : <VolumeX className="w-4 h-4" />}
+            </button>
+
             <button
               id="share-link-button"
               onClick={handleCopyLink}
@@ -510,7 +697,7 @@ export default function App() {
               ) : (
                 <>
                   <Copy className="w-4 h-4 text-[#FFE000]" />
-                  <span>ПОДЕЛИТЬСЯ СБОРКОЙ</span>
+                  <span>ПОДЕЛИТЬСЯ ФИЛЬТРАМИ</span>
                 </>
               )}
             </button>
@@ -554,9 +741,12 @@ export default function App() {
                   item={loadout.primary}
                   icon={<Crosshair className="w-4 h-4" />}
                   isRolling={isRolling}
-                  locked={!enabledKeys.includes('loadout-primary')}
-                  onToggleLock={() => toggleKey('loadout-primary')}
-                  onReroll={() => rerollSlot('primary')}
+                  locked={lockedSlots.primary}
+                  onToggleLock={() => toggleSlotLock('primary')}
+                  onReroll={() => {
+                    sound.click(soundEnabled);
+                    rerollSlot('primary');
+                  }}
                 />
 
                 {/* SECONDARY WEAPON CARD */}
@@ -565,9 +755,12 @@ export default function App() {
                   item={loadout.secondary}
                   icon={<Target className="w-4 h-4" />}
                   isRolling={isRolling}
-                  locked={!enabledKeys.includes('loadout-secondary')}
-                  onToggleLock={() => toggleKey('loadout-secondary')}
-                  onReroll={() => rerollSlot('secondary')}
+                  locked={lockedSlots.secondary}
+                  onToggleLock={() => toggleSlotLock('secondary')}
+                  onReroll={() => {
+                    sound.click(soundEnabled);
+                    rerollSlot('secondary');
+                  }}
                 />
 
                 {/* THROWABLE CARD */}
@@ -576,9 +769,12 @@ export default function App() {
                   item={loadout.throwable}
                   icon={<Bomb className="w-4 h-4" />}
                   isRolling={isRolling}
-                  locked={!enabledKeys.includes('loadout-throwable')}
-                  onToggleLock={() => toggleKey('loadout-throwable')}
-                  onReroll={() => rerollSlot('throwable')}
+                  locked={lockedSlots.throwable}
+                  onToggleLock={() => toggleSlotLock('throwable')}
+                  onReroll={() => {
+                    sound.click(soundEnabled);
+                    rerollSlot('throwable');
+                  }}
                 />
               </div>
             </div>
@@ -605,101 +801,59 @@ export default function App() {
                       icon={<Zap className="w-4 h-4 text-[#FFE000]" />}
                       isRolling={isRolling}
                       isStratagem={true}
-                      // For stratagems, they are collectively locked or enabled via types
-                      locked={
-                        !enabledKeys.includes('loadout-support') && 
-                        !enabledKeys.includes('loadout-backpack') && 
-                        !enabledKeys.includes('loadout-offensive') && 
-                        !enabledKeys.includes('loadout-defensive')
-                      }
-                      onToggleLock={() => {
-                        // Toggle all stratagem lock status together for simplicity
-                        const stratKeys = ['loadout-support', 'loadout-backpack', 'loadout-offensive', 'loadout-defensive'];
-                        const anyActive = stratKeys.some(k => enabledKeys.includes(k));
-                        setEnabledKeys(prev => {
-                          let next = prev.filter(k => !stratKeys.includes(k));
-                          if (!anyActive) {
-                            next = [...next, ...stratKeys];
-                          }
-                          updateUrl(next);
-                          return next;
-                        });
+                      locked={lockedSlots.stratagems[index]}
+                      onToggleLock={() => toggleStratagemLock(index)}
+                      onReroll={() => {
+                        sound.click(soundEnabled);
+                        rerollSlot('stratagem', index);
                       }}
-                      onReroll={() => rerollSlot('stratagem', index)}
                     />
                   );
                 })}
               </div>
             </div>
 
-            {/* ARMOR SUITE SECTION */}
-            <div>
-              <div className="flex items-center gap-2 mb-4 border-l-4 border-[#FFE000] pl-3">
-                <h3 className="font-display font-extrabold text-xl uppercase tracking-wider text-white">
-                  БРОНЕКОМПЛЕКТ «ПАТРИОТ»
-                </h3>
-                <span className="text-[10px] font-mono text-neutral-500 bg-neutral-900 border border-neutral-800 px-2 py-0.5 rounded">
-                  ЗАЩИТА И МАВИСКА
-                </span>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                {/* BODY ARMOR CARD */}
+            {/* ARMOR & BOOSTER SECTION */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {/* BODY ARMOR CARD */}
+              <div>
+                <div className="flex items-center gap-2 mb-4 border-l-4 border-[#FFE000] pl-3">
+                  <h3 className="font-display font-extrabold text-xl uppercase tracking-wider text-white">
+                    БРОНЕКОМПЛЕКТ «ПАТРИОТ»
+                  </h3>
+                </div>
                 <LoadoutCard
                   categoryName="КОМПЛЕКТ БРОНИ"
                   item={loadout.armor}
                   icon={<Shield className="w-4 h-4" />}
                   isRolling={isRolling}
-                  locked={!enabledKeys.includes('loadout-armor')}
-                  onToggleLock={() => toggleKey('loadout-armor')}
-                  onReroll={() => rerollSlot('armor')}
-                />
-
-                {/* HELMET CARD */}
-                <LoadoutCard
-                  categoryName="ТАКТИЧЕСКИЙ ШЛЕМ"
-                  item={loadout.helmet}
-                  icon={<Cpu className="w-4 h-4" />}
-                  isRolling={isRolling}
-                  locked={!enabledKeys.includes('loadout-armor')}
-                  onToggleLock={() => toggleKey('loadout-armor')}
-                  onReroll={() => rerollSlot('helmet')}
-                />
-
-                {/* CAPE CARD */}
-                <LoadoutCard
-                  categoryName="ПАТРИОТИЧЕСКИЙ ПЛАЩ"
-                  item={loadout.cape}
-                  icon={<Compass className="w-4 h-4" />}
-                  isRolling={isRolling}
-                  locked={!enabledKeys.includes('loadout-armor')}
-                  onToggleLock={() => toggleKey('loadout-armor')}
-                  onReroll={() => rerollSlot('cape')}
+                  locked={lockedSlots.armor}
+                  onToggleLock={() => toggleSlotLock('armor')}
+                  onReroll={() => {
+                    sound.click(soundEnabled);
+                    rerollSlot('armor');
+                  }}
                 />
               </div>
-            </div>
 
-            {/* MISSION BOOSTER */}
-            <div>
-              <div className="flex items-center gap-2 mb-4 border-l-4 border-[#FFE000] pl-3">
-                <h3 className="font-display font-extrabold text-xl uppercase tracking-wider text-white">
-                  УСИЛЕНИЕ ДЕСАНТНОЙ КАПСУЛЫ
-                </h3>
-                <span className="text-[10px] font-mono text-neutral-500 bg-neutral-900 border border-neutral-800 px-2 py-0.5 rounded">
-                  БУСТЕРЫ МИССИИ
-                </span>
-              </div>
-
-              <div className="grid grid-cols-1 gap-4">
-                {/* BOOSTER CARD */}
+              {/* BOOSTER CARD */}
+              <div>
+                <div className="flex items-center gap-2 mb-4 border-l-4 border-[#FFE000] pl-3">
+                  <h3 className="font-display font-extrabold text-xl uppercase tracking-wider text-white">
+                    УСИЛЕНИЕ ДЕСАНТНОЙ КАПСУЛЫ
+                  </h3>
+                </div>
                 <LoadoutCard
                   categoryName="МИССИОННЫЙ БУСТЕР"
                   item={loadout.booster}
                   icon={<Flame className="w-4 h-4 text-orange-500" />}
                   isRolling={isRolling}
-                  locked={!enabledKeys.includes('loadout-booster')}
-                  onToggleLock={() => toggleKey('loadout-booster')}
-                  onReroll={() => rerollSlot('booster')}
+                  locked={lockedSlots.booster}
+                  onToggleLock={() => toggleSlotLock('booster')}
+                  onReroll={() => {
+                    sound.click(soundEnabled);
+                    rerollSlot('booster');
+                  }}
                 />
               </div>
             </div>
@@ -772,7 +926,7 @@ export default function App() {
                       />
                       <FilterCheckbox
                         id="loadout-armor"
-                        label="Комплект брони (Шлем/Плащ)"
+                        label="Комплект брони"
                         checked={enabledKeys.includes('loadout-armor')}
                         onChange={() => toggleKey('loadout-armor')}
                       />
@@ -1129,6 +1283,18 @@ function LoadoutCard({
       {/* CARD CONTENT (IMAGE CONTAINER) */}
       <div className="my-1.5 flex-1 flex flex-col justify-center">
         {renderItemImage()}
+        {isStratagem && item?.code && (
+          <div className="mt-2 flex items-center justify-center gap-1" title="Код вызова стратагемы">
+            {item.code.split('').map((arrow, i) => (
+              <span
+                key={i}
+                className="w-5 h-5 flex items-center justify-center bg-neutral-900/90 border border-neutral-700/80 text-[#FFE000] font-mono text-[11px] font-bold leading-none"
+              >
+                {arrow}
+              </span>
+            ))}
+          </div>
+        )}
       </div>
 
       {/* CARD BODY (TEXT DESCRIPTION Below Image) */}
